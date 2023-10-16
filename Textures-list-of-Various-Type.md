@@ -26,10 +26,10 @@ You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xm
 
 The following part should be used as [CharacterID] in the main config, 
 if you want not to reskin someone else of CelesteNet:
+
 * player     ―――   # **vanilla**, Maddy
 * player_no_backpack     ―――   # **vanilla**, Maddy
 * player_badeline     ―――   # **vanilla**, Baddy
 * player_playback     ―――   # **vanilla**
-
 * junglehelper_madeline_lantern     ―――   # **JungleHelper**, Maddy
 * junglehelper_badeline_lantern     ―――   # **JungleHelper**, Baddy
