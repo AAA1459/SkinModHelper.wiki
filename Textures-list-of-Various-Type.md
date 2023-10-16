@@ -1,9 +1,11 @@
-Here are some texture records that maddy or baddy, 
-collected from some helpers or vanilla.
-
-
-the mian body:
+Intro:
 ------------------------------------
+Here are some textures records, collected from some helpers or vanilla:
+
+
+Maddy or Baddy Related:
+------------------------------------
+
 * badeline     ―――   # **vanilla**, SpriteID, Baddy, NPC
 * badelineBoost     ―――   # **vanilla**, SpriteID, Objects
 * badeline_Boss     ―――   # **vanilla**, SpriteID, Baddy, Objects
