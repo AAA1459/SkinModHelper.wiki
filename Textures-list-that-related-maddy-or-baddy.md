@@ -1,20 +1,5 @@
-tags explain:
-------------------------------------
-* **[Source]**
-  * Indicates the source of this contene, show as bold font.
-* SpriteID / PortraitID
-  * Indicates this content is SpriteID from _Sprites.xml_, or _Portraits.xml_.
-* Maddy / Baddy
-  * Indicates in this content, appeared the image of Maddy or Baddy.
-* CharacterID
-  * Overlay tag: SpriteId, Maddy, Baddy. 
-  * Indicates this SpriteID can as [Character_ID] of config and using new-name.
-* Objects
-  * Indicates this content similar as: kevin, pufferFish, bumper etc.
-* NPC
-  * Indicates this content is an NPC, or other.
-* Collectable
-  * Indicates this content is Collectable, such as strawberry, or more strawberry.
+Here are some texture records that maddy or baddy, 
+collected from some helpers or vanilla.
 
 
 the mian body:
