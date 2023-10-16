@@ -5,7 +5,7 @@ Here are some textures records, collected from some helpers or vanilla
 
 Maddy or Baddy Related
 ------------------------------------
-You can find those IDs in the corresponding helper's Sprites.xml:
+You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xml:
 
 * badeline     ―――   # **vanilla**, Baddy
 * badelineBoost     ―――   # **vanilla**
@@ -13,19 +13,15 @@ You can find those IDs in the corresponding helper's Sprites.xml:
 * badeline_beam     ―――   # **vanilla**
 * badeline_beam_start     ―――   # **vanilla**
 * badeline_projectile     ―――   # **vanilla**
-
 * CollabUtils2_sitBench     ―――   # **CollabUtils2**, Maddy
 * HonlyHelper_CatPetter     ―――   # **HonlyHelper**, Maddy
-
 * lookout     ―――   # **vanilla**, Maddy, Baddy
 * payphone     ―――   # **vanilla**, SpriteID, Maddy
-
-* WorldMapHelper_player     ―――   # **WorldMapHelper**, SpriteID, Maddy
-* WorldMapHelper_badeline     ―――   # **WorldMapHelper**, SpriteID, Baddy
-
-* XaphanHelper_player_ceiling     ―――   # **XaphanHelper**, SpriteID, Maddy
-* XaphanHelper_player_spinJump     ―――   # **XaphanHelper**, SpriteID, Maddy
-* XaphanHelper_player_slide     ―――   # **XaphanHelper**, SpriteID, Maddy
+* WorldMapHelper_player     ―――   # **WorldMapHelper**, Maddy
+* WorldMapHelper_badeline     ―――   # **WorldMapHelper**, Baddy
+* XaphanHelper_player_ceiling     ―――   # **XaphanHelper**, Maddy
+* XaphanHelper_player_spinJump     ―――   # **XaphanHelper**, Maddy
+* XaphanHelper_player_slide     ―――   # **XaphanHelper**, Maddy
 
 
 The following part should be used as [CharacterID] in the main config, 
