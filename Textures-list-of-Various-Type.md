@@ -47,6 +47,8 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml.
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 * **Mountain climber mark     ―――     "...Mountain/[OtherSprite_Path]/marker/[etc]"**
   * Vanilla texture from: ".../Mountain/marker/[etc]"
+Note: [OtherSprite_Path] in reskin path, can also look as [OtherSprite_ExPath] to do.
+
 
 When the following content mentions IDs, you can find them in default Sprites.xml.**
 
