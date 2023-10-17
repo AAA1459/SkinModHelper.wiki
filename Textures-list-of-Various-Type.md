@@ -39,7 +39,7 @@ Special extended texture
 Here will be included some extended textures allowed by SkinModHelper,
 Them can be used on your skin, or on your map. (17/10/23)
 
-**about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml.**
+about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml.
 
 * **Vanilla's death particle     ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
@@ -49,7 +49,7 @@ Them can be used on your skin, or on your map. (17/10/23)
 * **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 
-### When the following content mentions IDs, you can find them in default Sprites.xml.**
+When the following content mentions IDs, you can find them in default Sprites.xml.**
 
 * **Special ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
