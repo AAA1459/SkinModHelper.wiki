@@ -59,5 +59,5 @@ When the following content mentions IDs, you can find them in default Sprites.xm
   * Suitable for **theo_crystal**, **player**, etc.
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
-    * If need color, please directly filling into the texture.
+    * If you need color, please directly filling into the your particles.
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
