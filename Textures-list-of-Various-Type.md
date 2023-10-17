@@ -43,7 +43,7 @@ Them can be used on your skin, or on your map. (version 0.7.3)
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
 * **Special ID's death particle**     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"
   * Highest priority, Forced bound to the skins.
-  * Suitable for _TheoCrystal_, _Player_, _CelesteNet_ etcIDs.
+  * Suitable for **TheoCrystal**, **Player**, **CelesteNet**, etc IDs.
 * Special ID's death particle: "...Gameplay/[IDself's rootPath]/death_particle.png"
 
 
