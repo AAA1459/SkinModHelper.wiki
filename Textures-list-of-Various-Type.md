@@ -24,7 +24,7 @@ You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xm
 * XaphanHelper_player_slide     ―――   # **XaphanHelper**, Maddy
 
 
-The following part should be used as [CharacterID] in the main config, 
+The following part should be used as [CharacterID] in the main config with new name, 
 if you want not to reskin someone else of CelesteNet:
 
 * player     ―――   # **vanilla**, Maddy
