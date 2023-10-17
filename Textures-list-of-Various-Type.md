@@ -34,9 +34,9 @@ if you want not to reskin someone else of CelesteNet:
 * junglehelper_madeline_lantern     ―――   # **JungleHelper**, Maddy
 * junglehelper_badeline_lantern     ―――   # **JungleHelper**, Baddy
 
-Special extended texture
+Special texture setting/reskin
 ------------------------------------
-Here will be included some extended textures allowed by SkinModHelper,
+Here will be included some textures setting allowed by SkinModHelper,
 Them can be used on your skin, or on your map. (17/10/23)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml.
