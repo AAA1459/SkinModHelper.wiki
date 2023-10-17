@@ -49,15 +49,15 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
   * Vanilla texture from: ".../Mountain/marker/[etc]"
 
 
-When the following content mentions IDs, you can find them in default Sprites.xml.**
+the following content mentioned IDs, you can find them in default Sprites.xml.**
 
-* **Special ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
+* **Specify ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
   * Vanilla texture same as death particle.
   * Suitable for All hasHair IDs.
-* **Special ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
+* **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
   * Suitable for All hasHair IDs.
-* **Special ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
+* **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Highest priority, Forced bound to the skins.
   * Suitable for **theo_crystal**, **player**, etc.
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
