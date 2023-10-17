@@ -39,7 +39,7 @@ Special texture setting/reskin
 Here will be included some textures setting allowed by SkinModHelper,
 Them can be used on your skin, or on your map. (17/10/23)
 
-about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml.
+about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath] to do.
 
 * **Vanilla's death particle     ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
@@ -47,8 +47,6 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml.
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 * **Mountain climber mark     ―――     "...Mountain/[OtherSprite_Path]/marker/[etc]"**
   * Vanilla texture from: ".../Mountain/marker/[etc]"
-
-Note: [OtherSprite_Path] in reskin path, can also look as [OtherSprite_ExPath] to do.
 
 
 When the following content mentions IDs, you can find them in default Sprites.xml.**
