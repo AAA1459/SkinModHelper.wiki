@@ -41,7 +41,7 @@ Them can be used on your skin, or on your map. (17/10/23)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 
-* **Vanilla's death particle     ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
+* **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
 * **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/particles/feather.png"**
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
@@ -58,7 +58,6 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
   * Suitable for All hasHair IDs.
 * **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
-  * Highest priority, Forced bound to the skins.
   * Suitable for **theo_crystal**, **player**, etc.
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
