@@ -57,7 +57,8 @@ When the following content mentions IDs, you can find them in default Sprites.xm
 * **Special ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Highest priority, Forced bound to the skins.
   * Suitable for **theo_crystal**, **player**, etc.
-* **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
+> * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
+> * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
     * If you need color, please directly filling into the your particles.
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
