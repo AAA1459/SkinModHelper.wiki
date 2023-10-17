@@ -41,7 +41,6 @@ Them can be used on your skin, or on your map. (version 0.7.3)
 
 * Vanilla - death_particle: "...Gameplay/[OtherSprite_Path]/death_particle.png"
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-    * Use this will reskin the default death particles for all IDs
-
 * Special ID - death_particle: "...Gameplay/[OtherSprite_Path]/death_particle.png"
+  * Highest priority, Forced bound to the skins.
 
