@@ -5,7 +5,7 @@ Here are some textures records, collected from some helpers or vanilla
 
 Maddy or Baddy Related
 ------------------------------------
-You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xml:
+You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xml, then to reskin them in skin's xml
 
 * badeline     ―――   # **vanilla**, Baddy
 * badelineBoost     ―――   # **vanilla**
