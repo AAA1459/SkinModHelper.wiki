@@ -49,4 +49,10 @@ Them can be used on your skin, or on your map. (17/10/23)
   * Suitable for All IDs with hair.
 * **Special ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
   * Vanilla texture same as death particle.
-
+  * Suitable for All IDs with hair.
+* **Booster or flyFeather's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
+  * Suitable for Vanilla Entity
+* **particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
+  * Vanilla texture from: ".../Gameplay/particles/blob.png"
+    * If need color, please directly filling into the texture.
+  * Suitable for Vanilla Booster
