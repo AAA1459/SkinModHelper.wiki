@@ -49,7 +49,7 @@ Them can be used on your skin, or on your map. (17/10/23)
 * **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 
-**When the following content mentions IDs, you can find them in default Sprites.xml.**
+### When the following content mentions IDs, you can find them in default Sprites.xml.**
 
 * **Special ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
