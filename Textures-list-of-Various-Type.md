@@ -33,3 +33,10 @@ if you want not to reskin someone else of CelesteNet:
 * player_playback     ―――   # **vanilla**
 * junglehelper_madeline_lantern     ―――   # **JungleHelper**, Maddy
 * junglehelper_badeline_lantern     ―――   # **JungleHelper**, Baddy
+
+Special extended texture
+------------------------------------
+Here will be included some extended textures allowed by SkinModHelper,
+Them can be used on your skin, or on your map. (version 0.7.3)
+
+* "death_particle"death_particle.png
