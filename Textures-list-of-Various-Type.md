@@ -16,7 +16,7 @@ You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xm
 * CollabUtils2_sitBench     ―――   # **CollabUtils2**, Maddy
 * HonlyHelper_CatPetter     ―――   # **HonlyHelper**, Maddy
 * lookout     ―――   # **vanilla**, Maddy, Baddy
-* payphone     ―――   # **vanilla**, SpriteID, Maddy
+* payphone     ―――   # **vanilla**, Maddy
 * WorldMapHelper_player     ―――   # **WorldMapHelper**, Maddy
 * WorldMapHelper_badeline     ―――   # **WorldMapHelper**, Baddy
 * XaphanHelper_player_ceiling     ―――   # **XaphanHelper**, Maddy
