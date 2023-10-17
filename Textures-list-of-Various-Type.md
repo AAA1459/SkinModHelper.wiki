@@ -43,23 +43,20 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml.
 
 * **Vanilla's death particle     ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-* **Special ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
-  * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
-  * Suitable for All IDs with hair.
 * **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 
 When the following content mentions IDs, you can find them in default Sprites.xml.**
 
+* **Special ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
+  * Vanilla texture same as death particle.
+  * Suitable for All IDs with hair.
 * **Special ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
   * Suitable for All IDs with hair.
 * **Special ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Highest priority, Forced bound to the skins.
   * Suitable for **theo_crystal**, **player**, IDs in Sprites.xml.
-* **Special ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
-  * Vanilla texture same as death particle.
-  * Suitable for All IDs with hair.
 * **Booster or flyFeather's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Suitable for Vanilla Entity
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
