@@ -43,7 +43,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml.
 
 * **Vanilla's death particle     ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-* **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/blob.png"**
+* **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/particles/feather.png"**
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 
 When the following content mentions IDs, you can find them in default Sprites.xml.**
