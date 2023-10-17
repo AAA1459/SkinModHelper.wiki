@@ -37,13 +37,16 @@ if you want not to reskin someone else of CelesteNet:
 Special extended texture
 ------------------------------------
 Here will be included some extended textures allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (version 0.7.3)
+Them can be used on your skin, or on your map. (17/10/23)
 
 * **Vanilla's death particle     ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
 * **Special ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Highest priority, Forced bound to the skins.
-  * Suitable for **theo_crystal**, **player**, **CelesteNet**, etc IDs.
-* **Special ID's death particle: "...Gameplay/[IDself's rootPath]/bangs[number].png"**
-  * Suitable for **All IDs with hair**.
+  * Suitable for **theo_crystal**, **player**, IDs.
+* **Special ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
+  * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
+  * Suitable for All IDs with hair.
+* **Special ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
+  * Vanilla texture same as death particle.
 
