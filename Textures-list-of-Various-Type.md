@@ -54,7 +54,9 @@ When the following content mentions IDs, you can find them in default Sprites.xm
   * Suitable for All IDs with hair.
 * **Booster or flyFeather's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Suitable for Vanilla Entity
-* **particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
+* **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
     * If need color, please directly filling into the texture.
   * Suitable for Vanilla Booster Entity
+* **some particles when player get flyFeather     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
+  * Vanilla texture from: ".../Gameplay/particles/feather.png"
