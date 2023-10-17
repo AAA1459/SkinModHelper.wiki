@@ -39,8 +39,11 @@ Special extended texture
 Here will be included some extended textures allowed by SkinModHelper,
 Them can be used on your skin, or on your map. (version 0.7.3)
 
-* Vanilla - death_particle: "...Gameplay/[OtherSprite_Path]/death_particle.png"
+* **Vanilla's death particle**     ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-* Special ID - death_particle: "...Gameplay/[OtherSprite_Path]/death_particle.png"
+* **Special ID's death particle**     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"
   * Highest priority, Forced bound to the skins.
+  * Suitable for _TheoCrystal_, _Player_, _CelesteNet_ etcIDs.
+* Special ID's death particle: "...Gameplay/[IDself's rootPath]/death_particle.png"
+
 
