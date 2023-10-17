@@ -39,4 +39,9 @@ Special extended texture
 Here will be included some extended textures allowed by SkinModHelper,
 Them can be used on your skin, or on your map. (version 0.7.3)
 
-* "death_particle"death_particle.png
+* Vanilla - death_particle: "...Gameplay/[OtherSprite_Path]/death_particle.png"
+  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
+    * Use this will reskin the default death particles for all IDs
+
+* Special ID - death_particle: "...Gameplay/[OtherSprite_Path]/death_particle.png"
+
