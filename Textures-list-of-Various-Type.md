@@ -56,10 +56,8 @@ When the following content mentions IDs, you can find them in default Sprites.xm
   * Suitable for All IDs with hair.
 * **Special ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Highest priority, Forced bound to the skins.
-  * Suitable for **theo_crystal**, **player**, IDs in Sprites.xml.
-* **Booster or flyFeather's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
-  * Suitable for Vanilla Entity
+  * Suitable for **theo_crystal**, **player**, etc.
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
     * If need color, please directly filling into the texture.
-  * Suitable for Vanilla Booster Entity
+* **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
