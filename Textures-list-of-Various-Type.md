@@ -50,10 +50,10 @@ When the following content mentions IDs, you can find them in default Sprites.xm
 
 * **Special ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
   * Vanilla texture same as death particle.
-  * Suitable for All IDs with hair.
+  * Suitable for All hasHair IDs.
 * **Special ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
-  * Suitable for All IDs with hair.
+  * Suitable for All hasHair IDs.
 * **Special ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Highest priority, Forced bound to the skins.
   * Suitable for **theo_crystal**, **player**, etc.
