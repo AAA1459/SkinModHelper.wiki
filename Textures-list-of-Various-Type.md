@@ -61,4 +61,4 @@ When the following content mentions IDs, you can find them in default Sprites.xm
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
     * If you need color, please directly filling into the your particles.
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
-  * Vanilla texture usually from: ".../Gameplay/[orig IDself's rootPath]/outline.png"
+  * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
