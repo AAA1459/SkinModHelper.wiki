@@ -2,6 +2,36 @@ Intro
 ------------------------------------
 Here are some textures records, collected from some helpers or vanilla
 
+Special texture setting/reskin
+------------------------------------
+Here will be included some textures setting allowed by SkinModHelper,
+Them can be used on your skin, or on your map. (17/10/23)
+
+about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
+
+* **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
+  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
+* **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/particles/feather.png"**
+  * Vanilla texture from: ".../Gameplay/particles/feather.png"
+* **Mountain climber mark     ―――     "...Mountain/[OtherSprite_Path]/marker/[etc]"**
+  * Vanilla texture from: ".../Mountain/marker/[etc]"
+
+
+the following content mentioned IDs, you can find them in default Sprites.xml.**
+
+* **Specify ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
+  * Vanilla texture same as death particle.
+  * Suitable for All hasHair IDs.
+* **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
+  * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
+  * Suitable for All hasHair IDs.
+* **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
+  * Suitable for **theo_crystal**, **player**, etc.
+* **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
+  * Vanilla texture from: ".../Gameplay/particles/blob.png"
+    * If you need color, please directly filling into the your particles.
+* **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
+  * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
 
 Maddy or Baddy Related
 ------------------------------------
@@ -33,34 +63,3 @@ if you want not to reskin someone else of CelesteNet:
 * player_playback     ―――   # **vanilla**
 * junglehelper_madeline_lantern     ―――   # **JungleHelper**, Maddy
 * junglehelper_badeline_lantern     ―――   # **JungleHelper**, Baddy
-
-Special texture setting/reskin
-------------------------------------
-Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (17/10/23)
-
-about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
-
-* **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
-  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-* **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/particles/feather.png"**
-  * Vanilla texture from: ".../Gameplay/particles/feather.png"
-* **Mountain climber mark     ―――     "...Mountain/[OtherSprite_Path]/marker/[etc]"**
-  * Vanilla texture from: ".../Mountain/marker/[etc]"
-
-
-the following content mentioned IDs, you can find them in default Sprites.xml.**
-
-* **Specify ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair00.png"**
-  * Vanilla texture same as death particle.
-  * Suitable for All hasHair IDs.
-* **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
-  * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
-  * Suitable for All hasHair IDs.
-* **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
-  * Suitable for **theo_crystal**, **player**, etc.
-* **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
-  * Vanilla texture from: ".../Gameplay/particles/blob.png"
-    * If you need color, please directly filling into the your particles.
-* **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
-  * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
