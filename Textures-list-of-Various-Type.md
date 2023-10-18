@@ -5,7 +5,7 @@ Here are some textures records, collected from some helpers or vanilla
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (17/10/23)
+Them can be used on your skin, or on your map. (18/10/23)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 
@@ -30,8 +30,19 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
     * If you need color, please directly filling into the your particles.
+* **some particles when Clouds triggered     ―――     "...Gameplay/[IDself's rootPath]/clouds.png"**
+  * Vanilla texture from: ".../Gameplay/particles/cloud.png"
+    * If you need color, please directly filling into the your particles.
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
+
+Refill Related
+------------------------------------
+You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
+* refill     ―――   # **SkinModHelper** (using Vanilla Sprites)
+* refillTwo     ―――   # **SkinModHelper** (using Vanilla Sprites)
+
+
 
 Maddy or Baddy Related
 ------------------------------------
