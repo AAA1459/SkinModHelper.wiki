@@ -11,5 +11,5 @@ Entity Reskin Trigger     ―――   # **Ahorn**, **Loenn**
   * [entityIndex]      ―――   # On the basis of [EntityFullName], further filter the No.X to be reskin
     * Setting to "-1" can reskin all [EntityFullName]
   * [newSpriteID]     ―――    # Give the entities a new ID from Sprites.xml to finish reskin.
-    * Added extra "_" as the end to prevent that getting skin instead of vanilla
+    * if Add extra "_" as the end, can prevent that getting skin instead of vanilla
 
