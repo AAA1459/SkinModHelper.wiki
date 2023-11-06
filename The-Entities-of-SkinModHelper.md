@@ -6,7 +6,7 @@ Skin Swap Trigger     ―――   # **Ahorn**, **Loenn**
 
 Entity Reskin Trigger     ―――   # **Ahorn**, **Loenn**
 * using for change Specified entity's Sprite and Textures when player enter Trigger, 
-* be like modify a Strawberry to looks like Goldberry.
+* be like modify a normal Strawberry to only looks like Goldberry.
   * [entityFullName]     ―――    # Specify the Entity's TypeFullName to reskin them
   * [entityIndex]      ―――   # On the basis of [EntityFullName], further filter the No.X to be reskin
     * Setting to "-1" can reskin all [EntityFullName]
