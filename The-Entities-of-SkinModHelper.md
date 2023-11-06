@@ -4,6 +4,7 @@ Skin Swap Trigger     ―――   # **Ahorn**, **Loenn**
 * Change maps-player's "Player skin" by setting [skinId] of Trigger when they enter Trigger
   * setting [skinId] to "Default" can switch to madeline
 * I don't recommend this, but... maybe... Who might need it?
+  * Or someone day i will remake it.
 
 Entity Reskin Trigger     ―――   # **Ahorn**, **Loenn**
 * using for change Specified entity's Sprite and Textures when player enter Trigger, 
