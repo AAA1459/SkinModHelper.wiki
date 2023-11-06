@@ -13,4 +13,4 @@ Entity Reskin Trigger     ―――   # **Ahorn**, **Loenn**
     * Setting to "-1" can reskin all [EntityFullName]
   * [newSpriteID]     ―――    # Give the entities a new ID from Sprites.xml to finish reskin.
     * if Add extra "_" as the end, can prevent that getting skin instead of vanilla
-
+* Note: this Trigger needed Entity has a Field called "sprite", Otherwise this cannot reskin
