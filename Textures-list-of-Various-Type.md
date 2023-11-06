@@ -5,7 +5,7 @@ Here are some textures records, collected from some helpers or vanilla
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (28/10/23)
+Them can be used on your skin, or on your map. (6/11/23)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 
@@ -26,7 +26,7 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
     * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
   * Suitable for All hasHair IDs.
 * **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
-  * Suitable for **theo_crystal**, **player**, etc.
+  * Suitable for **theo_crystal**, **player**, **seeker**, etc.
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
     * If you need color, please directly filling into the your particles.
