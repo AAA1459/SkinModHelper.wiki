@@ -29,11 +29,11 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
   * Suitable for **theo_crystal**, **player**, **seeker**, or more.
     * Theoretically this should work for any entity if them has death effect. if not so please feedback it.
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
+  * If you need color, please directly filling into the your particles.
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
-    * If you need color, please directly filling into the your particles.
 * **some particles when Clouds triggered     ―――     "...Gameplay/[IDself's rootPath]/clouds.png"**
+  * If you need color, please directly filling into the your particles.
   * Vanilla texture from: ".../Gameplay/particles/cloud.png"
-    * If you need color, please directly filling into the your particles.
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
 
