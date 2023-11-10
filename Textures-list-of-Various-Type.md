@@ -27,7 +27,7 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
   * Suitable for All hasHair IDs.
 * **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Suitable for **theo_crystal**, **player**, **seeker**, or more.
-    * Theoretically: this should work for all things if them has death effect. if not please feedback it.
+    * Theoretically this should work for all entity if them has death effect. if not please feedback it.
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
     * If you need color, please directly filling into the your particles.
