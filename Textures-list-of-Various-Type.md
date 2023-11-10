@@ -5,7 +5,7 @@ Here are some textures records, collected from some helpers or vanilla
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (6/11/23)
+Them can be used on your skin, or on your map. (10/11/23)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 
