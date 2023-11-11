@@ -84,14 +84,11 @@ You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xm
 * goldberry     ―――   # **vanilla**
 * moonberry     ―――   # **vanilla**
 * ghostberry     ―――   # **vanilla**
-
 * moonghostberry     ―――   # **vanilla**, Ghost
 * ghostberry     ―――   # **vanilla**, Ghost
 * ghostberry     ―――   # **vanilla**, Ghost
-
 * strawberrySeed     ―――   # **vanilla**, Seed
 * ghostberrySeed     ―――   # **vanilla**, Seed
 * goldberrySeed     ―――   # **vanilla**, Seed, Unused
-
 * strawberryFriend     ―――   # **PetStrawberry** (using Vanilla Sprites)
 * ghostberryFriend     ―――   # **PetStrawberry** (using Vanilla Sprites)
