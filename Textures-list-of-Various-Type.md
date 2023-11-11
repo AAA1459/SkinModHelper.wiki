@@ -90,5 +90,5 @@ You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xm
 * ghostberrySeed     ―――   # **vanilla**, Ghost, Seed
 * strawberrySeed     ―――   # **vanilla**, Seed
 * goldberrySeed     ―――   # **vanilla** (Unused), Seed
-* strawberryFriend     ―――   # **PetStrawberry** (using Vanilla Sprites)
-* ghostberryFriend     ―――   # **PetStrawberry** (using Vanilla Sprites)
+* strawberryFriend     ―――   # **PetStrawberry**, VanillaSprites
+* ghostberryFriend     ―――   # **PetStrawberry**, VanillaSprites
