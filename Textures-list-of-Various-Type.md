@@ -75,3 +75,23 @@ if you want not to reskin someone else of CelesteNet:
 * player_playback     ―――   # **vanilla**
 * junglehelper_madeline_lantern     ―――   # **JungleHelper**, Maddy
 * junglehelper_badeline_lantern     ―――   # **JungleHelper**, Baddy
+
+Strawberry Related
+------------------------------------
+You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xml, then to reskin them in skin's xml
+
+* strawberry     ―――   # **vanilla**
+* goldberry     ―――   # **vanilla**
+* moonberry     ―――   # **vanilla**
+* ghostberry     ―――   # **vanilla**
+
+* moonghostberry     ―――   # **vanilla**, Ghost
+* ghostberry     ―――   # **vanilla**, Ghost
+* ghostberry     ―――   # **vanilla**, Ghost
+
+* strawberrySeed     ―――   # **vanilla**, Seed
+* ghostberrySeed     ―――   # **vanilla**, Seed
+* goldberrySeed     ―――   # **vanilla**, Seed, Unused
+
+* strawberryFriend     ―――   # **PetStrawberry** (using Vanilla Sprites)
+* ghostberryFriend     ―――   # **PetStrawberry** (using Vanilla Sprites)
