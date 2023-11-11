@@ -80,19 +80,6 @@ Strawberry Related
 ------------------------------------
 You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xml, then to reskin them in skin's xml
 
-* strawberry     ―――   # **vanilla**
-* goldberry     ―――   # **vanilla**
-* moonberry     ―――   # **vanilla**
-* ghostberry     ―――   # **vanilla**, Ghost
-* goldghostberry     ―――   # **vanilla**, Ghost
-* moonghostberry     ―――   # **vanilla**, Ghost
-* strawberrySeed     ―――   # **vanilla**, Seed
-* ghostberrySeed     ―――   # **vanilla**, Ghost, Seed
-* goldberrySeed     ―――   # **vanilla** (Unused), Seed
-* strawberryFriend     ―――   # **PetStrawberry**
-* ghostberryFriend     ―――   # **PetStrawberry**
-* goldberryFriend     ―――   # **PetStrawberry**
-* moonberryFriend     ―――   # **PetStrawberry**
 * CollabUtils2_speedBerry     ―――   # **CollabUtils2**
 * CollabUtils2_speedBerryExplosion     ―――   # **CollabUtils2**
 * CollabUtils2_rainbowBerry     ―――   # **CollabUtils2**
@@ -102,3 +89,16 @@ You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xm
 * CollabUtils2_ghostRainbowBerry     ―――   # **CollabUtils2**
 * CollabUtils2_silverBerry     ―――   # **CollabUtils2**
 * CollabUtils2_ghostSilverBerry     ―――   # **CollabUtils2**, Ghost
+* goldberry     ―――   # **vanilla**
+* ghostberry     ―――   # **vanilla**, Ghost
+* goldghostberry     ―――   # **vanilla**, Ghost
+* ghostberrySeed     ―――   # **vanilla**, Ghost, Seed
+* goldberrySeed     ―――   # **vanilla** (Unused), Seed
+* goldberryFriend     ―――   # **PetStrawberry**
+* ghostberryFriend     ―――   # **PetStrawberry**
+* moonberry     ―――   # **vanilla**
+* moonghostberry     ―――   # **vanilla**, Ghost
+* moonberryFriend     ―――   # **PetStrawberry**
+* strawberry     ―――   # **vanilla** 
+* strawberrySeed     ―――   # **vanilla**, Seed
+* strawberryFriend     ―――   # **PetStrawberry**
