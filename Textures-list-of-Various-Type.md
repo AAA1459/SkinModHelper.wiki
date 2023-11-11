@@ -93,3 +93,12 @@ You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xm
 * ghostberryFriend     ―――   # **PetStrawberry**
 * goldberryFriend     ―――   # **PetStrawberry**
 * moonberryFriend     ―――   # **PetStrawberry**
+* CollabUtils2_speedBerry     ―――   # **CollabUtils2**
+* CollabUtils2_speedBerryExplosion     ―――   # **CollabUtils2**
+* CollabUtils2_rainbowBerry     ―――   # **CollabUtils2**
+* CollabUtils2_holoRainbowBerry     ―――   # **CollabUtils2**
+* CollabUtils2_desaturatedHoloRainbowBerry     ―――   # **CollabUtils2**
+* CollabUtils2_perfectAnimation     ―――   # **CollabUtils2**
+* CollabUtils2_ghostRainbowBerry     ―――   # **CollabUtils2**
+* CollabUtils2_silverBerry     ―――   # **CollabUtils2**
+* CollabUtils2_ghostSilverBerry     ―――   # **CollabUtils2**, Ghost
