@@ -5,7 +5,7 @@ Here are some textures records, collected from some helpers or vanilla
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (11/11/23)
+Them can be used on your skin, or on your map. (13/11/23)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 
@@ -19,19 +19,20 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
 
 the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
-  * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
   * Suitable for All hasHair IDs.
+  * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
 * **Specify ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair[number].png"**
-  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
   * about [number], that same as indexing mechanism of bangs.
     * if you want set different texture for each segments of hair, so using this path:
       * ".../hair[number]_[Which segments of hair].png"
       * ".../hair[number]_-[Reciprocal-which segments of hair].png"
     * Note: ".../hair[number].png" must exist before do that.
   * Suitable for All hasHair IDs.
+  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
 * **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Suitable for **theo_crystal**, **player**, **seeker**, or more.
     * Theoretically this should work for any entity if them has death effect. if not so please feedback it.
+  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * If you need color, please directly filling into the your particles.
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
