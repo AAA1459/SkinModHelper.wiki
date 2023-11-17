@@ -26,7 +26,7 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
   * about [number], that same as indexing mechanism of bangs.
     * if you want set different texture for each segments of hair, so using those path:
       * ".../hair[number]_[Which segments of hair].png"
-      * ".../hair[number]_-[Reciprocal-which segments of hair].png"
+      * ".../hair[number]_-[Whict segments of hair, but reverse order].png"
     * Note: ".../hair[number].png" must exist before do that.
   * Suitable for All hasHair IDs.
 * **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
