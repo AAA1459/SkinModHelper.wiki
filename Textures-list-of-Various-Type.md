@@ -46,7 +46,7 @@ Extended player animations
 ------------------------------------
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to the players in xml:
 * demodash     ―――   # **SkinModHelper**     ―――     used when player doing an CrouchDash or DemoDash
-* anim_player_elytra_fly     ―――   # **CommunalHelper**
+* anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future
 
 
 Maddy or Baddy Related
