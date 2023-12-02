@@ -42,12 +42,11 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
 
-Refill Related
+Extended player animations
 ------------------------------------
-You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
-* refill     ―――   # **SkinModHelper**
-* refillTwo     ―――   # **SkinModHelper**
-
+Here we will introduce some extended animations keys of based on vanilla, You can add those animations to the players in xml:
+* demodash     ―――   # **SkinModHelper**
+* anim_player_elytra_fly     ―――   # **SkinModHelper**，CommunalHelper
 
 
 Maddy or Baddy Related
@@ -80,6 +79,12 @@ if you want not to reskin someone else of CelesteNet:
 * player_playback     ―――   # **vanilla**
 * junglehelper_madeline_lantern     ―――   # **JungleHelper**, Maddy
 * junglehelper_badeline_lantern     ―――   # **JungleHelper**, Baddy
+
+Refill Related
+------------------------------------
+You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
+* refill     ―――   # **SkinModHelper**
+* refillTwo     ―――   # **SkinModHelper**
 
 Strawberry Related
 ------------------------------------
