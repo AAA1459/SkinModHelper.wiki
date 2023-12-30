@@ -49,7 +49,6 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * dashCrouch     ―――   # **SkinModHelper-dev**     ―――     used when player doing an CrouchDash or DemoDash.
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future.
 
-
 Maddy or Baddy Related
 ------------------------------------
 You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xml, then to reskin them in skin's xml
