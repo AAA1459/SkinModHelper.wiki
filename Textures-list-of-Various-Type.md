@@ -46,8 +46,12 @@ Extended player animations
 ------------------------------------
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to the players in xml:
 * jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wavedash/wallbounce.
-* dashCrouch     ―――   # **SkinModHelper-dev**     ―――     used when player doing an CrouchDash or DemoDash.
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future.
+
+* dashCrouch     ―――   # **SkinModHelper-dev**     ―――     used when player doing an CrouchDash or DemoDash.
+* swimDash     ―――   # **SkinModHelper-dev**     ―――     used when player doing an dash in water.
+* swimDashCrouch     ―――   # **SkinModHelper-dev**     ―――     You know.
+* [keys]_carry     ―――   # **SkinModHelper-dev**     ―――     extended to when player carrying something.
 
 Maddy or Baddy Related
 ------------------------------------
