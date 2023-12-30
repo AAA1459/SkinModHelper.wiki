@@ -5,7 +5,7 @@ Here are some textures records, collected from some helpers or vanilla
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (22/12/23)
+Them can be used on your skin, or on your map. (30/12/23)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 
@@ -45,8 +45,8 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
 Extended player animations
 ------------------------------------
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to the players in xml:
-* demodash     ―――   # **SkinModHelper**     ―――     used when player doing an CrouchDash or DemoDash.
 * jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wavedash/wallbounce.
+* dashCrouch     ―――   # **SkinModHelper-dev**     ―――     used when player doing an CrouchDash or DemoDash.
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future.
 
 
