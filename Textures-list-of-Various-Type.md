@@ -50,7 +50,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * dashCrouch     ―――   # **SkinModHelper-dev**     ―――     used when player doing an CrouchDash or DemoDash.
 * swimDash     ―――   # **SkinModHelper-dev**     ―――     used when player doing an dash in water.
 * swimDashCrouch     ―――   # **SkinModHelper-dev**     ―――     You know.
-* [keys]_carry     ―――   # **SkinModHelper-dev**
+* [keye]_carry     ―――   # **SkinModHelper-dev**
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 
 Maddy or Baddy Related
