@@ -1,7 +1,7 @@
 Intro
 ------------------------------------
 Here are some textures records, collected from some helpers or vanilla
-[back to guide](https://github.com/AAA1459/SkinModHelper/blob/backup/docs/guide/README.md#more-miscellaneous)
+[[back to guide]](https://github.com/AAA1459/SkinModHelper/blob/backup/docs/guide/README.md#more-miscellaneous)
 
 Special texture setting/reskin
 ------------------------------------
