@@ -20,7 +20,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
 the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
-  * Suitable for All hasHair IDs.
+  `* Suitable for All hasHair IDs.`
 * **Specify ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
   * about [number], that same as indexing mechanism of bangs.
