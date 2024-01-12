@@ -5,7 +5,7 @@ Here are some textures records, collected from some helpers or vanilla
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (1/1/2024)
+Them can be used on your skin, or on your map. (12/1/2024)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 
@@ -15,6 +15,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 * **Mountain climber mark     ―――     "...Mountain/[OtherSprite_Path]/marker/[etc]"**
   * Vanilla texture from: ".../Mountain/marker/[etc]"
+  * Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game.
 
 
 the following content mentioned IDs, you can find them in default Sprites.xml.**
