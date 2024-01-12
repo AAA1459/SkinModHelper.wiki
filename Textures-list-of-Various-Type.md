@@ -21,7 +21,7 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
 * **Specify ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair[number].png"**
-  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
+  1. Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
   * about [number], that same as indexing mechanism of bangs.
     * if you want set different texture for each segments of hair, so using those path:
       * ".../hair[number]_[Which segments of hair].png"
