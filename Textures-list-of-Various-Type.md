@@ -15,7 +15,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 * **Mountain climber mark     ―――     "...Mountain/[OtherSprite_Path]/marker/[etc]"**
   * Vanilla texture from: ".../Mountain/marker/[etc]"
-  * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
+  * _Note: the reskin texture size should be 223x284, for make it look as big with vanilla in game._
 
 the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
