@@ -20,7 +20,6 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
 the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
-  * `Suitable for All hasHair IDs.`
 * **Specify ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
   * about [number], that same as indexing mechanism of bangs.
@@ -28,17 +27,15 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
       * ".../hair[number]_[Which segments of hair].png"
       * ".../hair[number]_-[Which segments of hair, but reverse order].png"
     * _Note: ".../hair[number].png" must exist before do that._
-  * `Suitable for All hasHair IDs.`
 * **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-  * `Suitable for **theo_crystal**, **player**, **seeker**, or more.`
-    * Theoretically this should work for any entity if them has death effect. if not so please feedback it.
+    * `Theoretically this should work for any entity if them has death effect. if not so please feedback it.`
 * **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
-  * _If you need color, please directly filling into the your particles._
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
-* **some particles when Clouds triggered     ―――     "...Gameplay/[IDself's rootPath]/clouds.png"**
   * _If you need color, please directly filling into the your particles._
+* **some particles when Clouds triggered     ―――     "...Gameplay/[IDself's rootPath]/clouds.png"**
   * Vanilla texture from: ".../Gameplay/particles/cloud.png"
+  * _If you need color, please directly filling into the your particles._
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
 
