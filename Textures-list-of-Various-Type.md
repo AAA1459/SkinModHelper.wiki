@@ -53,8 +53,8 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future.
 
 Introduce other somethings by the way... somethings that not only works to players.
-* deathExAnim     ―――   # **SkinModHelper**
-  * used when entity generating death particles. this will delay it until this anim not anim.
+* deathExAnim     ―――   # **SkinModHelper-dev**
+  * used when entity generating death particles. this will delay it until this anim finish.
 
 
 Maddy or Baddy Related
