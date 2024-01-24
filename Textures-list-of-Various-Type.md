@@ -41,10 +41,6 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
 
-Extended entity animations
-------------------------------------
-* deathExAnim     ―――   # **SkinModHelper**     ―――     used when player doing an dash in water.
-
 Extended player animations
 ------------------------------------
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to the players in xml:
@@ -59,6 +55,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 Introduce other somethings by the way... somethings that not only work on players.
 * deathExAnim     ―――   # **SkinModHelper**
   * used when entity generating death particles. this will delay it until this anim finish.
+
 
 Maddy or Baddy Related
 ------------------------------------
