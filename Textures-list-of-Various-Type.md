@@ -52,7 +52,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future.
 
-Introduce other somethings by the way... somethings that not only work on players.
+Introduce other somethings by the way... somethings that not only works to players.
 * deathExAnim     ―――   # **SkinModHelper**
   * used when entity generating death particles. this will delay it until this anim finish.
 
