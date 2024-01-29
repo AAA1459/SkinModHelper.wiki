@@ -7,7 +7,7 @@ Here are some textures records, collected from some helpers or vanilla.
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (12/1/2024)
+Them can be used on your skin, or on your map. (29/1/2024)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 * **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
@@ -128,7 +128,7 @@ Setting textures offset
 Here we will introduce a method that can modify texture's in-game location, it is universal and not depends on xmls.
 
 1. In the same folder as that texture, create a .meta.yaml file with the name of that texture.
-  * If the texture is "madeline.png", So create "madeline.meta.yaml" flie.
+   * If the texture is "madeline.png", So create "madeline.meta.yaml" flie.
 2. Write that texture information to the .meta.yaml file you create.
 ```
 X: [X offset value of texture in game]
