@@ -130,11 +130,13 @@ Here we will introduce a method that can modify texture's in-game location, it i
 1: In the same folder as that texture, create a .meta.yaml file with the name of that texture.
    * If the texture is "madeline.png", So create "madeline.meta.yaml" flie
 2. Write that texture information to the .meta.yaml file you create
-`X: [X offset value of texture in game]`
-`Y: [Y offset value of texture in game]`
-`Width: [pixel Width of texture]     # maybe, game need get its center point`
-`Height: [pixel Height of texture]`
-`Premultiplied: [true/false]    # about this i don't know.`
+```
+X: [X offset value of texture in game]
+Y: [Y offset value of texture in game]
+Width: [pixel Width of texture]     # maybe, game need get its center point
+Height: [pixel Height of texture]
+Premultiplied: [true/false]    # about this i don't know.
+```
 3. Restart the game to make it work or reload
 
 This method does not come from SkinModHelper, introduced it just for let more people know.
