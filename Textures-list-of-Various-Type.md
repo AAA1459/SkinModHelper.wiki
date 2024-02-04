@@ -59,7 +59,7 @@ Introduce other somethings by the way... somethings that not only works to playe
 
 Maddy or Baddy Related
 ------------------------------------
-You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xml, then to reskin them in skin's xml
+You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
 * badeline     ―――   # **vanilla**, Baddy
 * badelineBoost     ―――   # **vanilla**
@@ -99,7 +99,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 
 Strawberry Related
 ------------------------------------
-You can find those IDs in the corresponding helper's Sprites.xml or Portraits.xml, then to reskin them in skin's xml
+You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
 * CollabUtils2_speedBerry     ―――   # **CollabUtils2**
 * CollabUtils2_speedBerryExplosion     ―――   # **CollabUtils2**
