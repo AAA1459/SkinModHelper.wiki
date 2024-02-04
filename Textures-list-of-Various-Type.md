@@ -7,7 +7,7 @@ Here are some textures records, collected from some helpers or vanilla.
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (29/1/2024)
+Them can be used on your skin, or on your map. (4/2/2024)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 * **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
@@ -94,6 +94,8 @@ Refill Related
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
 * refill     ―――   # **SkinModHelper**
 * refillTwo     ―――   # **SkinModHelper**
+* ExtendedVariantMode_JumpRefill_Blue     ―――   # **ExtendedVariantMode**
+* ExtendedVariantMode_JumpRefill_Green     ―――   # **ExtendedVariantMode**
 
 Strawberry Related
 ------------------------------------
