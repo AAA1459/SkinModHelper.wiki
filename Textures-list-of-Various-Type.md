@@ -55,7 +55,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 Introduce other somethings by the way... somethings that not only works to players.
 * deathExAnim     ―――   # **SkinModHelper**
   * used when entity generating death particles. this will delay it until this anim finish.
-    * **(dev)** if you want the reverse version of it, so this `deathExAnim_Alt`
+    * **(dev)** if you want another anim when entity facing left, so this `deathExAnim_Alt`.
 
 
 Maddy or Baddy Related
