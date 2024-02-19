@@ -7,7 +7,7 @@ Here are some textures records, collected from some helpers or vanilla.
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (4/2/2024)
+Them can be used on your skin, or on your map. (19/2/2024)
 
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 * **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
@@ -47,9 +47,9 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * swimDash     ―――   # **SkinModHelper**     ―――     used when player doing an dash in water.
 * dashCrouch     ―――   # **SkinModHelper**     ―――     used when player doing an CrouchDash or DemoDash.
 * swimDashCrouch     ―――   # **SkinModHelper**     ―――     You know.
-* jumpHyper     ―――     # **SkinModHelper-dev**     ―――     used when player did an Hyper/wavedash/bunnyhop.
-* jumpSuper     ―――   # **SkinModHelper-dev**     ―――     used when player did an Super/bunnyhop.
-* wallBounce     ―――   # **SkinModHelper-dev**     ―――     used when player did an wallbounce.
+* jumpHyper     ―――     # **SkinModHelper**     ―――     used when player did an Hyper/wavedash/bunnyhop.
+* jumpSuper     ―――   # **SkinModHelper**     ―――     used when player did an Super/bunnyhop.
+* wallBounce     ―――   # **SkinModHelper**     ―――     used when player did an wallbounce.
 * jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wavedash/wallbounce.
 * [key]_carry     ―――   # **SkinModHelper**
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
@@ -58,7 +58,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 Introduce other somethings by the way... somethings that not only works to players.
 * deathExAnim     ―――   # **SkinModHelper**
   * used when entity generating death particles. this will delay it until this anim finish.
-    * **(dev)** if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
+    * if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
 
 
 Maddy or Baddy Related
