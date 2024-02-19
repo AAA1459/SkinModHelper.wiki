@@ -47,8 +47,8 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * swimDash     ―――   # **SkinModHelper**     ―――     used when player doing an dash in water.
 * dashCrouch     ―――   # **SkinModHelper**     ―――     used when player doing an CrouchDash or DemoDash.
 * swimDashCrouch     ―――   # **SkinModHelper**     ―――     You know.
-* jumpHyper     ―――     # **SkinModHelper-dev**     ―――     used when player did an Hyper/wavedash.
-* jumpSuper     ―――   # **SkinModHelper-dev**     ―――     used when player did an Super.
+* jumpHyper     ―――     # **SkinModHelper-dev**     ―――     used when player did an Hyper/wavedash or and bunnyhop.
+* jumpSuper     ―――   # **SkinModHelper-dev**     ―――     used when player did an Super or and bunnyhop.
 * wallBounce     ―――   # **SkinModHelper-dev**     ―――     used when player did an wallbounce.
 * jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wavedash/wallbounce.
 * [key]_carry     ―――   # **SkinModHelper**
