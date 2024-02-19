@@ -45,9 +45,13 @@ Extended player animations
 ------------------------------------
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to the players in xml:
 * swimDash     ―――   # **SkinModHelper**     ―――     used when player doing an dash in water.
-* jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wavedash/wallbounce.
 * dashCrouch     ―――   # **SkinModHelper**     ―――     used when player doing an CrouchDash or DemoDash.
 * swimDashCrouch     ―――   # **SkinModHelper**     ―――     You know.
+* jumpHyper     ―――   # **SkinModHelper**     ―――     used when player did an hyper/wavedash.
+* jumpSuper     ―――   # **SkinModHelper**     ―――     used when player did an super.
+* wallbounce     ―――   # **SkinModHelper**     ―――     used when player did an wallbounce.
+* jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wavedash/wallbounce.
+  * This animation will be interrupted when the player falls.
 * [key]_carry     ―――   # **SkinModHelper**
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future.
