@@ -50,7 +50,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * jumpHyper     ―――     # **SkinModHelper**     ―――     used when player did an Hyper/wavedash.
 * jumpSuper     ―――   # **SkinModHelper**     ―――     used when player did an Super.
 * wallBounce     ―――   # **SkinModHelper**     ―――     used when player did an wallbounce.
-* jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wavedash/wallbounce, But only last until falls.
+* jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wallbounce, But only last until falls.
 * [key]_carry     ―――   # **SkinModHelper**
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future.
