@@ -1,4 +1,4 @@
-**Note: Only the functions are introduced here, please see the next page for specific content.**
+**Note: Only the functions are introduced here, please see this for specific content.**
 
 Automatic things
 ---
@@ -12,10 +12,17 @@ Automatic things
 * Allows user to choose which parts of each skin are enabled and which parts are not enabled.
 ---
 * Makes the death particles can work with transparency given by the code.
+* the skin ColorGrades works takes priority over the additional colors of textures.
 ---
 For skins maker
 -------------------------------------------
 ---
-* Can setting colorGrades for badeline chaser.
 * Can setting flash colorGrade that used when player's hair flashing.
 ---
+* Can setting colorGrades for badeline or player.
+* Can setting hair color and texture for badeline or player, even each segment of hair.
+---
+
+
+
+
