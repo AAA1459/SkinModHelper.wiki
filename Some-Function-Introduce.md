@@ -4,12 +4,10 @@ Not all included, because someone is super lazy.
 
 For skins maker
 -------------------------------------------
-
 ***
-
 * Can setting `flash.png` colorGrade that used when player's hair flashing.
 * Can setting hair border color for player or silhouette or badeline
----
+***
 * Can setting colorGrades for badeline or player.
 * Can setting hair color and texture for badeline or player, even each segment of hair.
 ---
