@@ -1,4 +1,4 @@
-**Note: Only the functions are introduced here, and no Include more specific content**
+**Note: Only the functions are introduced here, please see the next page for specific content.**
 
 Automatic things
 ---
@@ -15,3 +15,7 @@ Automatic things
 ---
 For skins maker
 -------------------------------------------
+---
+* Can setting colorGrades for badeline chaser.
+* Can setting flash colorGrade that used on when player's hair flash.
+---
