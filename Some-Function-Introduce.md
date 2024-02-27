@@ -1,4 +1,4 @@
-**Note: Only the functions are introduced here, please see this for specific content.**
+**Note: Only the functions are introduced here, please see [this](https://github.com/AAA1459/SkinModHelper/wiki/Textures-list-of-Various-Type) for specific content**
 
 For skins maker
 -------------------------------------------
