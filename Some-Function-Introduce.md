@@ -1,6 +1,15 @@
 **Note: Only the functions are introduced here, please see this for specific content.**
 
-Automatic things
+For skins maker
+-------------------------------------------
+---
+* Can setting `flash.png` colorGrade that used when player's hair flashing.
+---
+* Can setting colorGrades for badeline or player.
+* Can setting hair color and texture for badeline or player, even each segment of hair.
+---
+
+More automatic things
 ---
 ---
 * Makes the player's dashs trail and particles sync with hair color.
@@ -13,14 +22,6 @@ Automatic things
 ---
 * Makes the death particles can work with transparency given by the code.
 * The skins colorGrades works takes priority over the additional colors of textures.
----
-For skins maker
--------------------------------------------
----
-* Can setting `flash.png` colorGrade that used when player's hair flashing.
----
-* Can setting colorGrades for badeline or player.
-* Can setting hair color and texture for badeline or player, even each segment of hair.
 ---
 
 
