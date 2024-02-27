@@ -25,7 +25,7 @@ More automatic things
 > 
 * Makes the death particles can work with transparency given by the code.
 * The skins colorGrades works takes priority over the additional colors of textures.
-  * Prevent colorGrades confusion if player is red flashing or somethings.
+  * Prevent it confusion if player is red flashing or somethings.
 
 
 
