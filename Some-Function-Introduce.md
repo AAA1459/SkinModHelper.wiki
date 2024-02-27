@@ -17,5 +17,5 @@ For skins maker
 -------------------------------------------
 ---
 * Can setting colorGrades for badeline chaser.
-* Can setting flash colorGrade that used on when player's hair flash.
+* Can setting flash colorGrade that used when player's hair flash.
 ---
