@@ -1,6 +1,6 @@
 **Note: Only the functions are introduced here, please see [this](https://github.com/AAA1459/SkinModHelper/wiki/Textures-list-of-Various-Type) for specific content**
 
-Not all included, because someone couldn't be bothered to sort it all out
+Not all included, because someone is too lazy to sort out all.
 
 For skins maker
 -------------------------------------------
