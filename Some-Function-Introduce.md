@@ -5,10 +5,10 @@ Automatic things
 * Makes the player's dashs trail and particles sync with hair color.
 * Makes the silhouette's hair color affect hair border color.
 * Makes the player's skin colorGrade works for lookout
-
+---
 * Allows enable multiple general skins at the same time.
 * Allows user to choose which parts of each skin are enabled and which parts are not enabled.
-
+---
 * Makes the death particles can work with transparency given by the code.
 
 For skins maker
