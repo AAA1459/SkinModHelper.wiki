@@ -12,8 +12,8 @@ For skins maker
 * Can setting hair color and texture for badeline or player, even each segment of hair.
 > 
 * Can setting trails color for entity.
-  * `such as: badeline, oshiro, seeker, bird`
-  * `except： player, silhouette`
+  * `such as: badeline, oshiro, seeker, bird.`
+  * `except： player, silhouette.`
 * Can setting death particles's color and ext-animation when it be calls for entity.
   * `such as: player, theo, seeker.`
 
