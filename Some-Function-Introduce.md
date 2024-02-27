@@ -2,6 +2,7 @@
 
 Automatic things
 ---
+---
 * Makes the player's dashs trail and particles sync with hair color.
 * Makes the silhouette's hair color affect hair border color.
 * Makes the player's skin colorGrade works for lookout
