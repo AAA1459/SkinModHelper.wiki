@@ -12,7 +12,7 @@ Automatic things
 * Allows user to choose which parts of each skin are enabled and which parts are not enabled.
 ---
 * Makes the death particles can work with transparency given by the code.
-* the skin ColorGrades works takes priority over the additional colors of textures.
+* The skins colorGrades works takes priority over the additional colors of textures.
 ---
 For skins maker
 -------------------------------------------
