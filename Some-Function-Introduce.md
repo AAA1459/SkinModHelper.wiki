@@ -11,6 +11,6 @@ Automatic things
 * Allows user to choose which parts of each skin are enabled and which parts are not enabled.
 ---
 * Makes the death particles can work with transparency given by the code.
-
+---
 For skins maker
 -------------------------------------------
