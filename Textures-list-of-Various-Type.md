@@ -21,6 +21,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
   * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
     * `223x284 come from Vanilla texture after cropping redundant borders`
 
+> 
 the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
