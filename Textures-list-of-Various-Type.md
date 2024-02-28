@@ -12,10 +12,8 @@ Them can be used on your skin, or on your map. (26/2/2024)
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 * **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-> 
 * **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/particles/feather.png"**
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
-> 
 * **Mountain climber mark     ―――     "...Mountain/[OtherSprite_Path]/marker/[etc]"**
   * Vanilla texture from: ".../Mountain/marker/[etc]"
   * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
@@ -25,7 +23,6 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
 the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's bangs     ―――     "...Gameplay/[IDself's rootPath]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
-> 
 * **Specify ID's hair     ―――     "...Gameplay/[IDself's rootPath]/hair[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
   * about [number], that same as indexing mechanism of bangs.
@@ -34,21 +31,18 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
       * ".../hair[number]_-[Which segments of hair, but reverse order].png"
     * _Note: ".../hair[number].png" must exist before do that._
 > 
-* **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
-  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-    * `Theoretically this should work for any entity if them has death effect. if not so please feedback it.`
-> 
 * **Badeline orb's stretch sprite     ―――     "...Gameplay/[IDself's rootPath]/stretch.png"**
   * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
-> 
 * **Booster's residue foam particles     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
   * _If you need color, please directly filling into the your particles._
-> 
 * **Some particles when Clouds triggered     ―――     "...Gameplay/[IDself's rootPath]/clouds.png"**
   * Vanilla texture from: ".../Gameplay/particles/cloud.png"
   * _If you need color, please directly filling into the your particles._
 > 
+* **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
+  * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
+    * `Theoretically this should work for any entity if them has death effect. if not so please feedback it.`
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
 
