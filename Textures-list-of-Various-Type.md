@@ -41,10 +41,10 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
   * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
 * **Booster's residue foam particles     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
-  * _If you need color, please directly filling into the your particles._
+  * `If you need color, please directly filling into the your particles.`
 * **Some particles when Clouds triggered     ―――     "...Gameplay/[IDself's rootPath]/clouds.png"**
   * Vanilla texture from: ".../Gameplay/particles/cloud.png"
-  * _If you need color, please directly filling into the your particles._
+  * `If you need color, please directly filling into the your particles.`
 
 Extended player animations
 ------------------------------------
