@@ -32,16 +32,16 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
     * `Theoretically this should work for any entity if them has death effect. if not so please feedback it.`
-* **some particles when Booster Launch     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
+* **Badeline orb's stretch sprite     ―――     "...Gameplay/[IDself's rootPath]/stretch.png"**
+  * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
+* **Booster's residue foam particles     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
   * _If you need color, please directly filling into the your particles._
-* **some particles when Clouds triggered     ―――     "...Gameplay/[IDself's rootPath]/clouds.png"**
+* **Some particles when Clouds triggered     ―――     "...Gameplay/[IDself's rootPath]/clouds.png"**
   * Vanilla texture from: ".../Gameplay/particles/cloud.png"
   * _If you need color, please directly filling into the your particles._
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
-* **Badeline orb's stretch sprite     ―――     "...Gameplay/[IDself's rootPath]/stretch.png"**
-  * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
 
 Extended player animations
 ------------------------------------
