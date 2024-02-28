@@ -10,6 +10,7 @@ For skins maker
 > 
 * Can setting colorGrades for badeline or player.
 * Can setting hair color and texture for badeline or player, even every segment of hair.
+* Can setting hair border color.
 > 
 * Can setting trails color for entity.
   * `such as: badeline, oshiro, seeker, bird.`
