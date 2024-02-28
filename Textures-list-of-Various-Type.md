@@ -36,7 +36,8 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
 * **Specify ID's death particle     ―――     "...Gameplay/[IDself's rootPath]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
     * `Theoretically this should work for any entity if them has death effect. if not so please feedback it.`
-> ### f
+>
+***
 * **Badeline orb's stretch sprite     ―――     "...Gameplay/[IDself's rootPath]/stretch.png"**
   * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
 * **Booster's residue foam particles     ―――     "...Gameplay/[IDself's rootPath]/blob.png"**
