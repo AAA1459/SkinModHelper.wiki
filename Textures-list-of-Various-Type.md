@@ -60,6 +60,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     in the future.
 
+---
 Introduce other somethings by the way... somethings that not only works to players.
 * deathExAnim     ―――   # **SkinModHelper**
   * used when entity generating death particles. this will delay it until this anim finish.
@@ -86,7 +87,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * XaphanHelper_player_spinJump     ―――   # **XaphanHelper**, Maddy
 * XaphanHelper_player_slide     ―――   # **XaphanHelper**, Maddy
 
-
+---
 The following should be rename as [CharacterID] in the main config, 
 if you want not to reskin someone else of CelesteNet:
 
