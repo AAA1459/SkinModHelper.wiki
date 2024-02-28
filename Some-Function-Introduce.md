@@ -5,12 +5,11 @@ Not all included, because someone is too lazy to sort out all.
 For skins maker
 -------------------------------------------
 > 
-* Can setting `flash.png` colorGrade that used when player's hair flashing.
-* Can setting hair border color for player or silhouette or badeline
-> 
 * Can setting colorGrades for badeline or player.
 * Can setting hair color and texture for badeline or player, even every segment of hair.
-* Can setting hair border color.
+> 
+* Can setting `flash.png` colorGrade that used when player's hair flashing.
+* Can setting hair border color for player or silhouette or badeline
 > 
 * Can setting trails color for entity.
   * `such as: badeline, oshiro, seeker, bird.`
