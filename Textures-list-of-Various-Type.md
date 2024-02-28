@@ -40,6 +40,8 @@ the following content mentioned IDs, you can find them in default Sprites.xml.**
   * _If you need color, please directly filling into the your particles._
 * **Various entities's outline     ―――     "...Gameplay/[IDself's rootPath]/outline.png"**
   * Vanilla texture usually from: ".../Gameplay/[origID's rootPath]/outline.png"
+* **Badeline orb's stretch sprite     ―――     "...Gameplay/[IDself's rootPath]/stretch.png"**
+  * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
 
 Extended player animations
 ------------------------------------
