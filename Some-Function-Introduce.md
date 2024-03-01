@@ -9,6 +9,7 @@ For skins maker
 -------------------------------------------
 > 
 * Can setting colorGrades for badeline or player.
+* Sync hair id to bangs id, be like if `bangs01.png` so `hair01.png`
 * Can setting hair color and texture for badeline or player, even every segment of hair.
 > 
 * Can setting `flash.png` colorGrade that used when player's hair flashing.
