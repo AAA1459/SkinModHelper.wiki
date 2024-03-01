@@ -21,6 +21,9 @@ For skins maker
   * `except： player, silhouette.`
 * Can setting death particles's color and ext-animation when it be calls for entity.
   * `such as: player, theo, seeker.`
+> 
+* Can setting player's low stamina flash color to non-red.
+* Can makes player's low stamina flash to affect the hair.
 
 More automatic things
 ---
