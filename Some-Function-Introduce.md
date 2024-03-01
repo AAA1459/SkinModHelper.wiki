@@ -24,6 +24,9 @@ For skins maker
 > 
 * Can setting player's low stamina flash color to non-red.
 * Can makes player's low stamina flash to affect the hair.
+> 
+* Can setting player to silhouette's color body, or silhouette to regular player.
+  * 
 
 More automatic things
 ---
