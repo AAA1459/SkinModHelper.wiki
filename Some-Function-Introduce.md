@@ -10,7 +10,8 @@ For skins maker
 > 
 * Sync player's hair id to bangs id, such as if `bangs01.png` so `hair01.png`
 * Can setting hair color and texture for badeline or player, even every segment of hair.
-* Can setting hair border color for player or silhouette or badeline
+* Can setting hair border color for player or silhouette or badeline.
+* Can setting hair length.
 > 
 * Can setting colorGrades to badeline or player in different dashes.
 * Can setting `flash.png` colorGrade that used when player's hair flashing.
