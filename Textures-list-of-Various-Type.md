@@ -4,6 +4,10 @@ Here are some textures records, collected from some helpers or vanilla.
 
 [[back to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
 
+[all vanilla textures as png format]
+(https://drive.google.com/file/d/1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet/view)
+[madeline's mini textbox from everest](https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Content/Graphics/Atlases/Portraits/textbox/madeline_mini.png)
+
 
 Special texture setting/reskin
 ------------------------------------
@@ -135,9 +139,6 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * strawberrySeed     ―――   # **vanilla**, Seed
 * strawberryFriend     ―――   # **PetStrawberry**
 
-Other record
-------------------------------------
-[all vanilla textures as `png` format](https://drive.google.com/file/d/1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet/view), instead of `data` :)
 
 Setting textures offset
 ------------------------------------
