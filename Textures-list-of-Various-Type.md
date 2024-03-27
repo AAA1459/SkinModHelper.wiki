@@ -156,3 +156,5 @@ Premultiplied: [true/false]    # about this i don't know.
 3. Restart the game to make it work or reload.
 
 This method does not come from SkinModHelper, introduced it just for let more people know.
+
+It's useful, **``especially when you want bigger player hair, but don't want to modify the player's hair metadata.``**
