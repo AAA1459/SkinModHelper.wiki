@@ -4,6 +4,7 @@ Here are some textures records, collected from some helpers or vanilla.
 
 [[back to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
 
+
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
@@ -134,6 +135,9 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * strawberrySeed     ―――   # **vanilla**, Seed
 * strawberryFriend     ―――   # **PetStrawberry**
 
+Other record
+------------------------------------
+[all vanilla textures as `png` format](https://drive.google.com/file/d/1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet/view), instead of `data` :)
 
 Setting textures offset
 ------------------------------------
