@@ -63,7 +63,6 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * [key]_carry     ―――   # **SkinModHelper**
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     used when player deploy its elytra in some maps.
-  * It has a crash if player skin doesn't have this animation, the fixes requires CH 1.19.5, aka version of future
 
 ---
 Introduce other somethings by the way... somethings that not only works to players.
