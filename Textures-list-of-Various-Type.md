@@ -62,7 +62,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wallbounce, But only last until falls.
 * [key]_carry     ―――   # **SkinModHelper**
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
-* anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     the new animation of communalhelper， [see this](https://github.com/CommunalHelper/CommunalHelper/wiki/Reference#configure-elytra-trigger)
+* anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     used when player deploy its elytra in some maps.
 
 ---
 Introduce other somethings by the way... somethings that not only works to players.
