@@ -157,4 +157,4 @@ Premultiplied: [true/false]    # about this i don't know.
 
 This method does not come from SkinModHelper, introduced it just for let more people know.
 
-It's useful, **``especially when you want bigger player hair, but don't want to modify the player's hair metadata.``**
+**(It's really useful, especially when you want bigger player hair, but don't want to modify the player's metadata for correct the offset)**
