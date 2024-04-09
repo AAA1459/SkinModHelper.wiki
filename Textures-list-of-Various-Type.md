@@ -11,7 +11,7 @@ Here are some textures records, collected from some helpers or vanilla.
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (27/3/2024)
+Them can be used on your skin, or on your map. (9/4/2024)
 
 ---
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
@@ -63,7 +63,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * [key]_carry     ―――   # **SkinModHelper**
   * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     used when player deploy its elytra in some maps.
-* XaphanHelper_ceilingIdle     ―――   # **XaphanHelper**     ―――     used when player grabing the ceiling
+* XaphanHelper_ceilingIdle     ―――   # **XaphanHelper**     ―――     used when player grabing the ceiling.
 * XaphanHelper_slopeSlide     ―――   # **XaphanHelper**     ―――     used when player slideing on slideable slope.
   * XaphanHelper's more related content could be found in its Sprites.xml, so won't dwell on it here.
 
@@ -90,9 +90,6 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * payphone     ―――   # **vanilla**, Maddy
 * WorldMapHelper_player     ―――   # **WorldMapHelper**, Maddy
 * WorldMapHelper_badeline     ―――   # **WorldMapHelper**, Baddy
-* XaphanHelper_player_ceiling     ―――   # **XaphanHelper**, Maddy
-* XaphanHelper_player_spinJump     ―――   # **XaphanHelper**, Maddy
-* XaphanHelper_player_slide     ―――   # **XaphanHelper**, Maddy
 
 ---
 The following should be rename as [CharacterID] in the main config, 
