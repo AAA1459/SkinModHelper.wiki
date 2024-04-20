@@ -1,6 +1,6 @@
 Intro
 ------------------------------------
-Here are some textures records, collected from some helpers or vanilla.
+Here are some textures records, collected from some helpers or vanilla. (20/4/2024)
 
 [[back to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
 
@@ -11,7 +11,7 @@ Here are some textures records, collected from some helpers or vanilla.
 Special texture setting/reskin
 ------------------------------------
 Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map. (9/4/2024)
+Them can be used on your skin, or on your map.
 
 * **Target sprites's bangs     ―――     "...Gameplay/[its directory]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
