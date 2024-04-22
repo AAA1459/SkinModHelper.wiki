@@ -38,7 +38,7 @@ Them can be used on your skin, or on your map.
   * `If you need color, please directly filling into the your particles.`
   * No guarantee of compatibility with most helpers.
 
----
+### Special texture about OtherSprite_Path
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 * **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
@@ -67,6 +67,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * WorldMapHelper_badeline     ―――   # **WorldMapHelper**, Baddy
 
 ---
+### `<player>` IDs
 The following should be rename as [CharacterID] in the main config, 
 if you want not to reskin someone else of CelesteNet:
 
@@ -108,6 +109,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * ExtendedVariantMode_JumpRefill_Blue     ―――   # **ExtendedVariantMode**
 * ExtendedVariantMode_JumpRefill_Green     ―――   # **ExtendedVariantMode**
 
+---
 ## Strawberry Related
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
@@ -134,7 +136,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * strawberrySeed     ―――   # **vanilla**, Seed
 * strawberryFriend     ―――   # **PetStrawberry**
 
-
+---
 ## Setting textures offset
 Here we will introduce a method that can modify texture's in-game location, it is universal and not depends on xmls.
 
