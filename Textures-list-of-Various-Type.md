@@ -38,7 +38,7 @@ Them can be used on your skin, or on your map.
   * `If you need color, please directly filling into the your particles.`
   * No guarantee of compatibility with most helpers.
 
-### about OtherSprite_Path
+### of about OtherSprite_Path
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 * **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
