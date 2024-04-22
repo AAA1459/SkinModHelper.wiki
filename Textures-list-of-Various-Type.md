@@ -21,19 +21,18 @@ Them can be used on your skin, or on your map.
       * ".../hair[number]_-[Which segments of hair, but reverse order].png"
     * _Note: ".../hair[number].png" must exist before do that._
 > 
-* **Various entities's outline     ―――     "...Gameplay/[target sprites's directory]/outline.png"**
-  * Original texture usually from: ".../Gameplay/[original directory]/outline.png". Of course this is nonsense.
-* **Various entities's death particle     ―――     "...Gameplay/[target sprites's directory]/death_particle.png"**
+* **Various entities's outline     ―――     "...Gameplay/[their sprites directory]/outline.png"**
+* **Various entities's death particle     ―――     "...Gameplay/[its sprites directory]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
     * `Theoretically this should work for any entity if them has death effect. if not so please feedback it.`
 >
 * **Badeline orb's stretch sprite     ―――     "...Gameplay/[its sprites directory]/stretch.png"**
   * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
-* **Booster class entities's residue foam particles     ―――     "...Gameplay/[entity's sprites directory]/blob.png"**
+* **Booster class entities's residue foam particles     ―――     "...Gameplay/[their sprites directory]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
   * `If you need color, please directly filling into the your particles.`
   * No compatibility with most helpers.
-* **Some particles when Clouds triggered     ―――     "...Gameplay/[entity's sprites directory]/clouds.png"**
+* **Some particles when Clouds triggered     ―――     "...Gameplay/[their sprites directory]/clouds.png"**
   * Vanilla texture from: ".../Gameplay/particles/cloud.png"
   * `If you need color, please directly filling into the your particles.`
   * No guarantee of compatibility with most helpers.
@@ -41,7 +40,7 @@ Them can be used on your skin, or on your map.
 ---
 ### of about OtherSprite_Path
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
-* **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
+* **some particle when players dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
 * **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/particles/feather.png"**
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
