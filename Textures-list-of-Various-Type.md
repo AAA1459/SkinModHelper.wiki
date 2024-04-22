@@ -31,11 +31,11 @@ Them can be used on your skin, or on your map.
 >
 * **Badeline orb's stretch sprite     ―――     "...Gameplay/[its sprites directory]/stretch.png"**
   * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
-* **Booster class entities's residue foam particles     ―――     "...Gameplay/[target sprites's directory]/blob.png"**
+* **Booster class entities's residue foam particles     ―――     "...Gameplay/[entity's sprites directory]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
   * `If you need color, please directly filling into the your particles.`
   * No compatibility with most helpers.
-* **Some particles when Clouds triggered     ―――     "...Gameplay/[target sprites's directory]/clouds.png"**
+* **Some particles when Clouds triggered     ―――     "...Gameplay/[entity's sprites directory]/clouds.png"**
   * Vanilla texture from: ".../Gameplay/particles/cloud.png"
   * `If you need color, please directly filling into the your particles.`
   * No guarantee of compatibility with most helpers.
