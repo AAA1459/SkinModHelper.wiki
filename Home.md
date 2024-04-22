@@ -1,6 +1,6 @@
 Welcome to the SkinModHelper wiki!
-empty
-empty
-empty
-null
-empty
+* _empty_
+* `empty`
+* ememptypty
+* null
+* **empty**
