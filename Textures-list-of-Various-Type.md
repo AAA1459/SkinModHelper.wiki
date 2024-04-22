@@ -7,7 +7,7 @@ Here are some textures records, collected from some helpers or vanilla. (22/4/20
 * [[Madeline's mini textbox from everest]](https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Content/Graphics/Atlases/Portraits/textbox/madeline_mini.png)
 
 ---
-## Special texture setting/reskin
+## _Special texture setting/reskin_
 Here will be included some textures setting allowed by SkinModHelper,
 Them can be used on your skin, or on your map.
 
@@ -38,6 +38,7 @@ Them can be used on your skin, or on your map.
   * `If you need color, please directly filling into the your particles.`
   * No guarantee of compatibility with most helpers.
 
+---
 ### of about OtherSprite_Path
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 * **some particle when player dies    ―――     "...Gameplay/[OtherSprite_Path]/death_particle.png"**
@@ -50,7 +51,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
     * `223x284 come from Vanilla texture after cropping redundant borders`
 
 ---
-## Maddy or Baddy Related
+## _Maddy or Baddy Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
 * badeline     ―――   # **vanilla**, Baddy
@@ -102,7 +103,7 @@ Introduce other somethings by the way... somethings that not only works to playe
     * if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
 
 ---
-## Refill Related
+## _Refill Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
 * refill     ―――   # **SkinModHelper**
 * refillTwo     ―――   # **SkinModHelper**
@@ -110,7 +111,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * ExtendedVariantMode_JumpRefill_Green     ―――   # **ExtendedVariantMode**
 
 ---
-## Strawberry Related
+## _Strawberry Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
 * CollabUtils2_speedBerry     ―――   # **CollabUtils2**
@@ -137,7 +138,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * strawberryFriend     ―――   # **PetStrawberry**
 
 ---
-## Setting textures offset
+## _Setting textures offset_
 Here we will introduce a method that can modify texture's in-game location, it is universal and not depends on xmls.
 
 1. In the same folder as that texture, create a .meta.yaml file with the name of that texture.
