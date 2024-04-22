@@ -1,6 +1,6 @@
 Intro
 ------------------------------------
-Here are some textures records, collected from some helpers or vanilla. (20/4/2024)
+Here are some textures records, collected from some helpers or vanilla. (22/4/2024)
 
 [[back to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
 
@@ -53,7 +53,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
 
 Extended player animations
 ------------------------------------
-Here we will introduce some extended animations keys of based on vanilla, You can add those animations to the players in xml:
+Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
 * swimDash     ―――   # **SkinModHelper**     ―――     used when player doing an dash in water.
 * dashCrouch     ―――   # **SkinModHelper**     ―――     used when player doing an CrouchDash or DemoDash.
 * swimDashCrouch     ―――   # **SkinModHelper**     ―――     You know.
