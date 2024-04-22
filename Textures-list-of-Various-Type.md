@@ -1,5 +1,4 @@
-Intro
-------------------------------------
+## Intro
 Here are some textures records, collected from some helpers or vanilla. (22/4/2024)
 
 [[back to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
@@ -7,9 +6,8 @@ Here are some textures records, collected from some helpers or vanilla. (22/4/20
 * [[All vanilla textures of png format]](https://drive.google.com/file/d/1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet/view)
 * [[Madeline's mini textbox from everest]](https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Content/Graphics/Atlases/Portraits/textbox/madeline_mini.png)
 
-
-Special texture setting/reskin
-------------------------------------
+---
+## Special texture setting/reskin
 Here will be included some textures setting allowed by SkinModHelper,
 Them can be used on your skin, or on your map.
 
@@ -51,9 +49,8 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
   * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
     * `223x284 come from Vanilla texture after cropping redundant borders`
 
-
-Maddy or Baddy Related
-------------------------------------
+---
+## Maddy or Baddy Related
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
 * badeline     ―――   # **vanilla**, Baddy
@@ -80,9 +77,8 @@ if you want not to reskin someone else of CelesteNet:
 * junglehelper_madeline_lantern     ―――   # **JungleHelper**, Maddy
 * junglehelper_badeline_lantern     ―――   # **JungleHelper**, Baddy
 
-
-Extended player animations
-------------------------------------
+---
+### Extended player animations
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
 * swimDash     ―――   # **SkinModHelper**     ―――     used when player doing an dash in water.
 * dashCrouch     ―――   # **SkinModHelper**     ―――     used when player doing an CrouchDash or DemoDash.
@@ -104,17 +100,15 @@ Introduce other somethings by the way... somethings that not only works to playe
   * used when entity generating death particles. this will delay it until this anim finish.
     * if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
 
-
-Refill Related
-------------------------------------
+---
+## Refill Related
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
 * refill     ―――   # **SkinModHelper**
 * refillTwo     ―――   # **SkinModHelper**
 * ExtendedVariantMode_JumpRefill_Blue     ―――   # **ExtendedVariantMode**
 * ExtendedVariantMode_JumpRefill_Green     ―――   # **ExtendedVariantMode**
 
-Strawberry Related
-------------------------------------
+## Strawberry Related
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
 * CollabUtils2_speedBerry     ―――   # **CollabUtils2**
@@ -141,8 +135,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * strawberryFriend     ―――   # **PetStrawberry**
 
 
-Setting textures offset
-------------------------------------
+## Setting textures offset
 Here we will introduce a method that can modify texture's in-game location, it is universal and not depends on xmls.
 
 1. In the same folder as that texture, create a .meta.yaml file with the name of that texture.
