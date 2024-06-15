@@ -44,11 +44,15 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
 * **some particles when player get flyFeather     ―――     "...Gameplay/[OtherSprite_Path]/particles/feather.png"**
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
+* **Interact icons     ―――     ".../Gui/[OtherSprite_Path]/hover/[idle or highlight]"**
+  * Vanilla texture from: ".../Gui/hover/[idle or highlight]"
 * **Mountain climber mark     ―――     "...Mountain/[OtherSprite_Path]/marker/[etc]"**
   * Vanilla texture from: ".../Mountain/marker/[etc]"
   * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
     * `223x284 come from Vanilla texture after cropping redundant borders`
-
+* **The loading icon of game startup     ―――     ".../Overworld/[OtherSprite_Path]/loading/[etc]"**
+  * Vanilla texture from: ".../Overworld/loading/[etc]"
+  * _Note: its skins works is randomly, doesn't matter with your currently enabled skin._
 ---
 ## _Maddy or Baddy Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
