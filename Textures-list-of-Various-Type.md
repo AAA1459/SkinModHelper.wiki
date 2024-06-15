@@ -52,7 +52,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
     * `223x284 come from Vanilla texture after cropping redundant borders`
 * **The loading icon of game startup     ―――     ".../Overworld/[OtherSprite_Path]/loading/[etc]"**
   * Vanilla texture from: ".../Overworld/loading/[etc]"
-  * _Note: its skins works is randomly, doesn't matter with your currently enabled skin._
+  * `Note: its skins works is randomly, doesn't matter with your currently enabled skin.`
 ---
 ## _Maddy or Baddy Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
