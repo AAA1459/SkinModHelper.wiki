@@ -1,5 +1,5 @@
 ## Intro
-Here are some textures records, collected from some helpers or vanilla. (22/4/2024)
+Here are some textures records, collected from some helpers or vanilla. (17/6/2024)
 
 [[back to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
 
