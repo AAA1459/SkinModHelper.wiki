@@ -14,8 +14,7 @@ For skins maker
 * Can setting hair length.
 > 
 * Fixed the player's `duck` animation looping the first frame in vanilla.
-* Made the player's `lookup` animation can goto to a looping animation that name start with "lookup", and won't replay the `lookup` like vanilla
-  * `duck` same
+* Made the player's `lookup` animation can goto to a looping animation that name start with "lookup", and won't replay the `lookup` like vanilla. 
 > 
 * Can setting colorGrades to badeline or player in different dashes.
 * Can setting `flash.png` colorGrade that used when player's hair flashing.
