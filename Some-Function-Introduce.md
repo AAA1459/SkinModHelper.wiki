@@ -13,7 +13,7 @@ For skins maker
 * Can setting hair border color for player or silhouette or badeline.
 * Can setting hair length.
 > 
-* Fixed for vanilla, the player's `duck` animation looping the first frame.
+* Fixed in vanilla, the player's `duck` animation looping the first frame.
 * Made the player's `lookup` animation can goto to a new animation with the name prefix "lookup", and won't replay the `lookup` like vanilla
 > 
 * Can setting colorGrades to badeline or player in different dashes.
