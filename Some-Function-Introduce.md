@@ -1,5 +1,5 @@
 **Note: Only the functions are introduced here, please see 
-[this wiki](https://github.com/AAA1459/SkinModHelper/wiki/Textures-list-of-Various-Type) or 
+[this page](https://github.com/AAA1459/SkinModHelper/wiki/Textures-list-of-Various-Type) or 
 [this guide](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
  for specific content**
 
