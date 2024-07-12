@@ -1,5 +1,5 @@
 ## Intro
-Here are some textures records, collected from some helpers or vanilla. (17/6/2024)
+Here are some textures records, collected from some helpers or vanilla. (12/7/2024)
 
 * [[jump to banana page]](https://gamebanana.com/mods/473796)
 * [[jump to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
@@ -87,18 +87,20 @@ if you want not to reskin someone else of CelesteNet:
 ---
 ### Extended player animations
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
-* swimDash     ―――   # **SkinModHelper**     ―――     used when player doing an dash in water.
-* dashCrouch     ―――   # **SkinModHelper**     ―――     used when player doing an CrouchDash or DemoDash.
-* swimDashCrouch     ―――   # **SkinModHelper**     ―――     You know.
-* jumpHyper     ―――     # **SkinModHelper**     ―――     used when player did an Hyper/wavedash.
-* jumpSuper     ―――   # **SkinModHelper**     ―――     used when player did an Super.
-* wallBounce     ―――   # **SkinModHelper**     ―――     used when player did an wallbounce.
-* jumpCrazy     ―――   # **SkinModHelper**     ―――     used when player did an super/hyper/wallbounce, But only last until falls.
-* [key]_carry     ―――   # **SkinModHelper**
-  * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
-* anim_player_elytra_fly     ―――   # **CommunalHelper**     ―――     used when player deploy its elytra in some maps.
-* XaphanHelper_ceilingIdle     ―――   # **XaphanHelper**     ―――     used when player grabing the ceiling.
-* XaphanHelper_slopeSlide     ―――   # **XaphanHelper**     ―――     used when player slideing on slideable slope.
+# **SkinModHelper**
+  * swimDash     ―――     used when player doing an dash in water.
+  * dashCrouch     ―――     used when player doing an CrouchDash or DemoDash.
+  * swimDashCrouch     ―――     You know.
+  * jumpHyper     ―――     used when player did an Hyper/wavedash.
+  * jumpSuper     ―――     used when player did an Super.
+  * wallBounce     ―――     used when player did an wallbounce.
+  * jumpCrazy     ―――     used when player did an super/hyper/wallbounce, But only last until falls.
+  * [key]_carry     ―――     extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
+# **CommunalHelper**
+  * anim_player_elytra_fly     ―――     used when player deploy its elytra in some maps.
+# **XaphanHelper**
+  * XaphanHelper_ceilingIdle     ―――     used when player grabing the ceiling.
+  * XaphanHelper_slopeSlide     ―――     used when player slideing on slideable slope.
   * `XaphanHelper's more related content could be found in its Sprites.xml, so won't dwell on it here.`
 
 ---
