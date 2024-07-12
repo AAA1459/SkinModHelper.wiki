@@ -87,7 +87,7 @@ if you want not to reskin someone else of CelesteNet:
 ---
 ### Extended player animations
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
-# **SkinModHelper**
+**SkinModHelper**
   * swimDash     ―――     used when player doing an dash in water.
   * dashCrouch     ―――     used when player doing an CrouchDash or DemoDash.
   * swimDashCrouch     ―――     You know.
@@ -96,9 +96,9 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * wallBounce     ―――     used when player did an wallbounce.
   * jumpCrazy     ―――     used when player did an super/hyper/wallbounce, But only last until falls.
   * [key]_carry     ―――     extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
-# **CommunalHelper**
+**CommunalHelper**
   * anim_player_elytra_fly     ―――     used when player deploy its elytra in some maps.
-# **XaphanHelper**
+**XaphanHelper**
   * XaphanHelper_ceilingIdle     ―――     used when player grabing the ceiling.
   * XaphanHelper_slopeSlide     ―――     used when player slideing on slideable slope.
   * `XaphanHelper's more related content could be found in its Sprites.xml, so won't dwell on it here.`
