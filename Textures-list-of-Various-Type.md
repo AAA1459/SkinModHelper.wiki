@@ -96,7 +96,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * jumpSuper     ―――     used when player did an Super.
   * wallBounce     ―――     used when player did an wallbounce.
   * jumpCrazy     ―――     used when player did an super/hyper/wallbounce, But only last until falls.
-  * [key]_carry
+  * [key]_carry     ―――     
     * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * **CommunalHelper**
   * anim_player_elytra_fly     ―――     used when player deploy its elytra in some maps.
