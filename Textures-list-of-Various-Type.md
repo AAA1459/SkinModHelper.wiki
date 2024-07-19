@@ -59,30 +59,38 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
 ## _Maddy or Baddy Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
-* badeline     ―――   # **vanilla**, Baddy
-* badelineBoost     ―――   # **vanilla**
-* badeline_Boss     ―――   # **vanilla**，Baddy
-* badeline_beam     ―――   # **vanilla**
-* badeline_beam_start     ―――   # **vanilla**
-* badeline_projectile     ―――   # **vanilla**
-* CollabUtils2_sitBench     ―――   # **CollabUtils2**, Maddy
-* HonlyHelper_CatPetter     ―――   # **HonlyHelper**, Maddy
-* lookout     ―――   # **vanilla**, Maddy, Baddy
-* payphone     ―――   # **vanilla**, Maddy
-* WorldMapHelper_player     ―――   # **WorldMapHelper**, Maddy
-* WorldMapHelper_badeline     ―――   # **WorldMapHelper**, Baddy
+* **vanilla**
+  * badeline     ―――   # Baddy
+  * badelineBoost
+  * badeline_Boss     ―――   # Baddy
+  * badeline_beam
+  * badeline_beam_start
+  * badeline_projectile
+  * lookout     ―――   # Maddy, Baddy
+  * payphone     ―――   # Maddy
+* **CollabUtils2**
+  * CollabUtils2_sitBench     ―――   # Maddy
+* **HonlyHelper**
+  * HonlyHelper_CatPetter     ―――   # Maddy
+* **WorldMapHelper**
+  * WorldMapHelper_player     ―――   # Maddy
+  * WorldMapHelper_badeline     ―――   # Baddy
+* **XaphanHelper**
+  * XaphanHelper_player_spinJump     ―――   # Maddy
 
 ---
 ### `<player>` IDs
 The following should be rename as [CharacterID] in the main config, 
 if you want not to reskin someone else of CelesteNet:
 
-* player     ―――   # **vanilla**, Maddy
-* player_no_backpack     ―――   # **vanilla**, Maddy
-* player_badeline     ―――   # **vanilla**, Baddy
-* player_playback     ―――   # **vanilla**
-* junglehelper_madeline_lantern     ―――   # **JungleHelper**, Maddy
-* junglehelper_badeline_lantern     ―――   # **JungleHelper**, Baddy
+* **vanilla**
+  * player     ―――   # Maddy
+  * player_no_backpack     ―――   # Maddy
+  * player_badeline     ―――   # Baddy
+  * player_playback
+* **JungleHelper**
+  * junglehelper_madeline_lantern     ―――   # Maddy
+  * junglehelper_badeline_lantern     ―――   # Baddy
 
 ---
 ### Extended player animations
@@ -114,10 +122,12 @@ Introduce other somethings by the way... somethings that not only works to playe
 ---
 ## _Refill Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
-* refill     ―――   # **SkinModHelper**
-* refillTwo     ―――   # **SkinModHelper**
-* ExtendedVariantMode_JumpRefill_Blue     ―――   # **ExtendedVariantMode**
-* ExtendedVariantMode_JumpRefill_Green     ―――   # **ExtendedVariantMode**
+* **SkinModHelper**
+  * refill
+  * refillTwo
+* **ExtendedVariantMode**
+  * ExtendedVariantMode_JumpRefill_Blue
+  * ExtendedVariantMode_JumpRefill_Green
 
 ---
 ## _Strawberry Related_
