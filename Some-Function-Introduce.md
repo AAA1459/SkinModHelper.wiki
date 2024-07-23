@@ -32,6 +32,8 @@ For skins maker
 More automatic things
 ---
 > 
+* Makes the player play the carry animations if carrying something into cutscene
+> 
 * Makes the player's dashs trail and particles sync with hair color.
 * Makes the silhouette's hair color affect hair border color.
 * Makes the player's colorGrade works for lookout.
