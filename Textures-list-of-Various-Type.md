@@ -96,7 +96,7 @@ if you want not to reskin someone else of CelesteNet:
 ### Extended player animations
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
 * **SkinModHelper**
-  * swimSide     ―――     **(dev)** used swimming sideways
+  * swimSide     ―――     used swimming sideways
   * swimDash     ―――     used when player doing an dash in water.
   * dashCrouch     ―――     used when player doing an CrouchDash or DemoDash.
   * swimDashCrouch     ―――     You know.
