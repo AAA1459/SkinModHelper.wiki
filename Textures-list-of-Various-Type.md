@@ -14,6 +14,7 @@ Them can be used on your skin, or on your map.
 
 * **Target sprites's bangs     ―――     "...Gameplay/[its directory]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
+>
 * **Target sprites's hair     ―――     "...Gameplay/[its directory]/hair[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
   * about [number], that same as indexing mechanism of bangs.
@@ -29,6 +30,7 @@ Them can be used on your skin, or on your map.
 >
 * **Badeline orb's stretch sprite     ―――     "...Gameplay/[its sprites directory]/stretch.png"**
   * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
+>
 * **Booster class entities's residue foam particles     ―――     "...Gameplay/[their sprites directory]/blob.png"**
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
   * `If you need color, please directly filling into the your particles.`
