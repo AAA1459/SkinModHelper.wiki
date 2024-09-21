@@ -90,6 +90,7 @@ if you want not to reskin someone else of CelesteNet:
   * player_playback
 * [**JungleHelper**](https://gamebanana.com/mods/292711)
   * junglehelper_madeline_lantern     ―――   # Maddy
+    * https://github.com/user-attachments/assets/f98b79d8-d2f9-4b68-8553-bf3ba700acbb
   * junglehelper_badeline_lantern     ―――   # Baddy
 
 ---
