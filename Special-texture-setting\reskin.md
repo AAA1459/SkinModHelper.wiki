@@ -41,6 +41,7 @@ Them can be used on your skin, or on your map.
   * `If you need color, please directly filling into the your particles.`
   * No guarantee of compatibility with most helpers.
 
+---
 # _OtherSprite_Path part_
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 
