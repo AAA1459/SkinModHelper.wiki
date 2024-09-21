@@ -3,6 +3,9 @@
 Here will be included some textures setting allowed by SkinModHelper,
 Them can be used on your skin, or on your map.
 
+---
+# _General part_
+
 ##
 ### Target sprites's bangs
   * Required reskin path: ".../Gameplay/[its directory]/bangs[number].png"
