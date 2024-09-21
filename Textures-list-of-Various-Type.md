@@ -109,8 +109,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 * [**CommunalHelper**](https://gamebanana.com/mods/53697)
   * anim_player_elytra_fly     ―――     used when player deploy its elytra in some maps.
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
-  * XaphanHelper_ceilingIdle     ―――     used when player grabing the ceiling.
-  * XaphanHelper_ceilingMove     ―――     same above
+  * `XaphanHelper_ceilingIdle` ― `XaphanHelper_ceilingMove` ―――>> used when player grabing the ceiling.
   * XaphanHelper_slopeSlide     ―――     used when player slideing on slideable slope.
   * XaphanHelper_turnAround     ―――     unused for now
 
