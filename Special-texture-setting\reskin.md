@@ -44,6 +44,7 @@ Them can be used on your skin, or on your map.
 ---
 # _OtherSprite_Path part_
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
+
 ---
 ###  Some particles when players dies
   * Required reskin path: "...Gameplay/[OtherSprite_Path]/death_particle.png"
