@@ -3,11 +3,12 @@
 Here will be included some textures setting allowed by SkinModHelper,
 Them can be used on your skin, or on your map.
 
-## Target sprites's bangs
+##
+#### Target sprites's bangs
   * Required reskin path: ".../Gameplay/[its directory]/bangs[number].png"
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
-
-## Target sprites's hair
+##
+#### Target sprites's hair
   * Required reskin path: "...Gameplay/[its directory]/hair[number].png"
   * about [number], that same as indexing mechanism of bangs.
     * if you want set different texture for each segments of hair, so using those path:
@@ -15,26 +16,26 @@ Them can be used on your skin, or on your map.
       * ".../hair[number]_-[Which segments of hair, but reverse order].png"
     * _Note: ".../hair[number].png" must exist before do that._
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-
-## Various entities's outline
+##
+#### Various entities's outline
   * Required reskin path: "...Gameplay/[their sprites directory]/outline.png"
-
-## Various entities's death particle
+##
+#### Various entities's death particle
   * Required reskin path: "...Gameplay/[its sprites directory]/death_particle.png"
     * `Theoretically this should work for any entity if them has death effect. if not so please feedback it.`
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-
-## Badeline orb's stretch sprite
+##
+#### Badeline orb's stretch sprite
   * Required reskin path: "...Gameplay/[its sprites directory]/stretch.png"
   * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
-
-## Booster class entities's residue foam particles
+##
+#### Booster class entities's residue foam particles
   * Required reskin path: "...Gameplay/[their sprites directory]/blob.png"
   * Vanilla texture from: ".../Gameplay/particles/blob.png"
   * `If you need color, please directly filling into the your particles.`
   * No compatibility with most helpers.
-
-## Some particles when Clouds triggered 
+##
+#### Some particles when Clouds triggered 
   * Required reskin path: "...Gameplay/[their sprites directory]/clouds.png"
   * Vanilla texture from: ".../Gameplay/particles/cloud.png"
   * `If you need color, please directly filling into the your particles.`
@@ -43,26 +44,26 @@ Them can be used on your skin, or on your map.
 ---
 # _OtherSprite_Path part_
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
-
-## Some particles when players dies
+##
+#### Some particles when players dies
   * Required reskin path: "...Gameplay/[OtherSprite_Path]/death_particle.png"
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
-
-## Some particles when players get flyFeather
+##
+#### Some particles when players get flyFeather
   * Required reskin path: "...Gameplay/[OtherSprite_Path]/particles/feather.png"
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
-
-## Interact icons 
+##
+#### Interact icons 
   * Required reskin path: ".../Gui/[OtherSprite_Path]/hover/[idle or highlight]"
   * Vanilla texture from: ".../Gui/hover/[idle or highlight]"
-
-## Mountain climber mark 
+##
+#### Mountain climber mark 
   * Required reskin path: "...Mountain/[OtherSprite_Path]/marker/[etc]"
   * Vanilla texture from: ".../Mountain/marker/[etc]"
   * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
     * `223x284 come from Vanilla texture after cropping redundant borders`
-
-## The loading icon of game startup 
+##
+#### The loading icon of game startup 
   * Required reskin path: ".../Overworld/[OtherSprite_Path]/loading/[etc]"
   * Vanilla texture from: ".../Overworld/loading/[etc]"
   * _Note: its skins works is randomly, doesn't matter with your currently enabled skin._
