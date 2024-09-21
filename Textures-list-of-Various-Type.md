@@ -1,5 +1,5 @@
 ## Intro
-Here are some textures records, collected from some helpers or vanilla. (12/7/2024)
+Here are some textures records, collected from some helpers or vanilla. (21/9/2024)
 
 * [[jump to banana page]](https://gamebanana.com/mods/473796)
 * [[jump to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
@@ -91,6 +91,7 @@ if you want not to reskin someone else of CelesteNet:
 * [**JungleHelper**](https://gamebanana.com/mods/292711)
   * junglehelper_madeline_lantern     ―――   # Maddy
   * junglehelper_badeline_lantern     ―――   # Baddy
+<br>![ml](https://github.com/user-attachments/assets/3d3dbc12-f993-45cc-86f4-0bb798e44065) ![bl](https://github.com/user-attachments/assets/ab3d5d30-b2a4-4222-b57d-6cee5e706575)
 
 ---
 ### Extended player animations
