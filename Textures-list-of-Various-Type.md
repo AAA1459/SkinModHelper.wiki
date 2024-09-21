@@ -23,9 +23,9 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * badeline_projectile
   * `lookout` <sup>_____________________</sup> `payphone` <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d) ―― ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
-  * CollabUtils2_sitBench <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
+  * `CollabUtils2_sitBench` <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
-  * HonlyHelper_CatPetterh <br> ![petter](https://github.com/user-attachments/assets/7ec29efa-cc4a-47ac-a3ca-02d9f16c81ce)
+  * `HonlyHelper_CatPetterh` <br> ![petter](https://github.com/user-attachments/assets/7ec29efa-cc4a-47ac-a3ca-02d9f16c81ce)
 * [**WorldMapHelper**](https://gamebanana.com/mods/333375)
   * WorldMapHelper_player     ―――   # Maddy
   * WorldMapHelper_badeline     ―――   # Baddy
@@ -62,7 +62,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * [key]_carry ―――>>     
     * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * [**CommunalHelper**](https://gamebanana.com/mods/53697)
-  * anim_player_elytra_fly ―――>> used when player deploy its elytra in some maps.
+  * `anim_player_elytra_fly` ―――>> used when player deploy its elytra in some maps.
 <br> ![fly](https://github.com/user-attachments/assets/714f1d19-9b45-45a6-ba6d-2e6aac8ba0e7)
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
   * `XaphanHelper_ceilingIdle` ― `XaphanHelper_ceilingMove` ―――>> used when player grabing the ceiling.
