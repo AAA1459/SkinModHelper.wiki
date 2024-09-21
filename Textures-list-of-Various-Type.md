@@ -21,8 +21,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * badeline_beam
   * badeline_beam_start
   * badeline_projectile
-  * lookout <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d)
-  * payphone <br> ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
+  * `lookout` <sup>――――――――</sup> `payphone` <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d) ― ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
   * CollabUtils2_sitBench <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
