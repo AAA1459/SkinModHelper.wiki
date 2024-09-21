@@ -68,7 +68,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * badeline_projectile
   * lookout     ―――   # Maddy, Baddy
   * payphone     ―――   # Maddy
-* **CollabUtils2**
+* [**CollabUtils2**](https://gamebanana.com/mods/53704)
   * CollabUtils2_sitBench     ―――   # Maddy
 * **HonlyHelper**
   * HonlyHelper_CatPetter     ―――   # Maddy
