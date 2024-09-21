@@ -26,7 +26,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
   * CollabUtils2_sitBench <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
-  * HonlyHelper_CatPetterh <br> ![petter](https://github.com/user-attachments/assets/8bd482de-5ef6-46be-aef7-0651d8d7967c)
+  * HonlyHelper_CatPetterh <br> ![petter](https://github.com/user-attachments/assets/01693513-0804-4886-88ab-96f7cab6c622)
 * [**WorldMapHelper**](https://gamebanana.com/mods/333375)
   * WorldMapHelper_player     ―――   # Maddy
   * WorldMapHelper_badeline     ―――   # Baddy
