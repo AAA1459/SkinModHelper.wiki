@@ -21,7 +21,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * badeline_beam
   * badeline_beam_start
   * badeline_projectile
-  * `lookout` <sup>_____________________</sup> `payphone` <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d) ―― ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
+  * `lookout` <sup>----------------------</sup> `payphone` <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d) ―― ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
   * `CollabUtils2_sitBench` <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
@@ -43,7 +43,7 @@ if you want not to reskin someone else of CelesteNet:
   * player_badeline     ―――   # Baddy
   * player_playback
 * [**JungleHelper**](https://gamebanana.com/mods/292711)
-  * `junglehelper_madeline_lantern` <sup>____</sup> `junglehelper_badeline_lantern`
+  * `junglehelper_madeline_lantern` <sup>----</sup> `junglehelper_badeline_lantern`
     <br> ![ml](https://github.com/user-attachments/assets/656ab7be-4041-42fd-906e-eb6d9c98ae46) ――――――― ![bl](https://github.com/user-attachments/assets/fb3b3b6d-057b-49ea-bbd8-d5a03a7ad059)
 
 
@@ -68,6 +68,12 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * `XaphanHelper_ceilingIdle` ― `XaphanHelper_ceilingMove` ―――>> used when player grabing the ceiling.
   * XaphanHelper_slopeSlide ―――>> used when player slideing on slideable slope.
   * XaphanHelper_turnAround ―――>> unused for now
+* Kelper
+  * `kelper_reachDown` <sup>--------</sup> `kelper_reachUp` <sup>-----------</sup> `kelper_touch` <br>
+![kelper_reachDown](https://github.com/user-attachments/assets/d1eec3a9-6313-4fdc-9bdd-2fbea7a6ae9c) ―― ![kelper_reachUp](https://github.com/user-attachments/assets/4f76f073-d5ae-4dae-bf72-220aa1b39115) ―― ![kelper_touch](https://github.com/user-attachments/assets/a068e25d-24c4-4022-858d-4ab94ae5c5b2)
+
+
+
 
 ---
 Introduce other somethings by the way... somethings that not only works to players.
