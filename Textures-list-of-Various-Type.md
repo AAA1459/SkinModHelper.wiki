@@ -65,13 +65,15 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * `anim_player_elytra_fly` ―――>> used when player deploy its elytra in some maps.
 <br> ![fly](https://github.com/user-attachments/assets/714f1d19-9b45-45a6-ba6d-2e6aac8ba0e7)
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
-  * `XaphanHelper_ceilingIdle` ― `XaphanHelper_ceilingMove` ―――>> used when player grabing the ceiling.
-  * XaphanHelper_slopeSlide ―――>> used when player slideing on slideable slope.
+  * `XaphanHelper_ceilingIdle` `XaphanHelper_ceilingMove` ―――>> used when player grabing the ceiling.
+<br> ![XaphanHelper_ceilingMove](https://github.com/user-attachments/assets/f32cca24-a664-43c9-b3f1-10c4bdf1ea98)
+  * `XaphanHelper_slopeSlide` ―――>> used when player slideing on slideable slope.
+<br> ![slopeSlide](https://github.com/user-attachments/assets/12ce5bd8-0687-430a-945d-6edc3a84f187)
   * XaphanHelper_turnAround ―――>> unused for now
 * [**Kelper**](https://gamebanana.com/mods/525058)
   * Interactive animations when interact with its entity
-    * `kelper_reachDown` <sup>--------</sup> `kelper_reachUp` <sup>-----------</sup> `kelper_touch` <br>
-![kelper_reachDown](https://github.com/user-attachments/assets/d1eec3a9-6313-4fdc-9bdd-2fbea7a6ae9c) ―― ![kelper_reachUp](https://github.com/user-attachments/assets/4f76f073-d5ae-4dae-bf72-220aa1b39115) ―― ![kelper_touch](https://github.com/user-attachments/assets/a068e25d-24c4-4022-858d-4ab94ae5c5b2)
+    * `kelper_reachDown` <sup>--------</sup> `kelper_reachUp` <sup>-----------</sup> `kelper_touch`
+<br> ![kelper_reachDown](https://github.com/user-attachments/assets/d1eec3a9-6313-4fdc-9bdd-2fbea7a6ae9c) ―― ![kelper_reachUp](https://github.com/user-attachments/assets/4f76f073-d5ae-4dae-bf72-220aa1b39115) ―― ![kelper_touch](https://github.com/user-attachments/assets/a068e25d-24c4-4022-858d-4ab94ae5c5b2)
 
 
 
