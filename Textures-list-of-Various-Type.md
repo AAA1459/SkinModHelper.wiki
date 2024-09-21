@@ -96,22 +96,22 @@ if you want not to reskin someone else of CelesteNet:
 ### Extended player animations
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
 * [**SkinModHelper**](https://gamebanana.com/mods/473796)
-  * swimSide     ―――     used swimming sideways
-  * swimDash     ―――     used when player doing an dash in water.
-  * dashCrouch     ―――     used when player doing an CrouchDash or DemoDash.
-  * swimDashCrouch     ―――     You know.
-  * jumpHyper     ―――     used when player did an Hyper/wavedash.
-  * jumpSuper     ―――     used when player did an Super.
-  * wallBounce     ―――     used when player did an wallbounce.
-  * jumpCrazy     ―――     used when player did an super/hyper/wallbounce, But only last until falls.
-  * [key]_carry     ―――     
+  * swimSide ―――>> used swimming sideways
+  * swimDash ―――>> used when player doing an dash in water.
+  * dashCrouch ―――>> used when player doing an CrouchDash or DemoDash.
+  * swimDashCrouch ―――>> You know.
+  * jumpHyper ―――>> used when player did an Hyper/wavedash.
+  * jumpSuper  ―――>> used when player did an Super.
+  * wallBounce ―――>> used when player did an wallbounce.
+  * jumpCrazy ―――>> used when player did an super/hyper/wallbounce, But only last until falls.
+  * [key]_carry ―――>>     
     * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * [**CommunalHelper**](https://gamebanana.com/mods/53697)
-  * anim_player_elytra_fly     ―――     used when player deploy its elytra in some maps.
+  * anim_player_elytra_fly ―――>> used when player deploy its elytra in some maps.
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
   * `XaphanHelper_ceilingIdle` ― `XaphanHelper_ceilingMove` ―――>> used when player grabing the ceiling.
-  * XaphanHelper_slopeSlide     ―――     used when player slideing on slideable slope.
-  * XaphanHelper_turnAround     ―――     unused for now
+  * XaphanHelper_slopeSlide ―――>> used when player slideing on slideable slope.
+  * XaphanHelper_turnAround ―――>> unused for now
 
 ---
 Introduce other somethings by the way... somethings that not only works to players.
