@@ -13,7 +13,7 @@ Them can be used on your skin, or on your map.
 ##
 ### Target sprites's hair
   * Required reskin path: "...Gameplay/[its directory]/hair[number].png"
-  * about [number], that same as indexing mechanism of bangs.
+    * about [number], that same as indexing mechanism of bangs.
     * if you want set different texture for each segments of hair, so using those path:
       * ".../hair[number]_[Which segments of hair].png"
       * ".../hair[number]_-[Which segments of hair, but reverse order].png"
