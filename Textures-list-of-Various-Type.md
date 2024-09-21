@@ -24,7 +24,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * lookout     ―――   # Maddy, Baddy
   * payphone     ―――   # Maddy
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
-  * CollabUtils2_sitBench     ―――   # Maddy
+  * CollabUtils2_sitBench <br> ![sitBench](https://github.com/user-attachments/assets/2408effd-6831-4a0b-969d-dadbe8e0ca92)
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
   * HonlyHelper_CatPetter     ―――   # Maddy
 * [**WorldMapHelper**](https://gamebanana.com/mods/333375)
