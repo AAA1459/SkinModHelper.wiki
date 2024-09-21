@@ -6,8 +6,8 @@ Here are some textures records, collected from some helpers or vanilla. (21/9/20
 >
 * [[All vanilla textures of png format]](https://drive.google.com/file/d/1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet/view)
 * [[Madeline's mini textbox from everest]](https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Content/Graphics/Atlases/Portraits/textbox/madeline_mini.png), Appears in some custom maps, such as Into The Jungle
-
-* Other wiki page:
+>
+* Recommended subpages
   * ["More customizable textures"](https://github.com/AAA1459/SkinModHelper/wiki/More-customizable-textures)
 
 ---
