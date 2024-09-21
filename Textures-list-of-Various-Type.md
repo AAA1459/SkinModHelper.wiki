@@ -1,6 +1,5 @@
 ## Intro
 Here are some textures records, collected from some helpers or vanilla. (21/9/2024)
-
 * [[jump to banana page]](https://gamebanana.com/mods/473796)
 * [[jump to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
 >
