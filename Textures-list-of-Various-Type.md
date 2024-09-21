@@ -1,4 +1,4 @@
-## Intro
+# Intro
 Here are some textures records, collected from some helpers or vanilla. (21/9/2024)
 
 * [[jump to banana page]](https://gamebanana.com/mods/473796)
@@ -8,11 +8,11 @@ Here are some textures records, collected from some helpers or vanilla. (21/9/20
 * [[Madeline's mini textbox from everest]](https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Content/Graphics/Atlases/Portraits/textbox/madeline_mini.png), Appears in some custom maps, such as Into The Jungle
 
 ---
-## _Special texture setting/reskin_
+# _Special texture setting/reskin_
 Here will be included some textures setting allowed by SkinModHelper,
 Them can be used on your skin, or on your map.
 
-* **Target sprites's bangs     ―――     "...Gameplay/[its directory]/bangs[number].png"**
+## **Target sprites's bangs     ―――     "...Gameplay/[its directory]/bangs[number].png"**
   * Vanilla texture from: ".../Gameplay/characters/player/bangs[number].png"
 >
 * **Target sprites's hair     ―――     "...Gameplay/[its directory]/hair[number].png"**
