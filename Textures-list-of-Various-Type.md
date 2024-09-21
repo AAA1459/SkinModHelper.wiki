@@ -53,11 +53,11 @@ Them can be used on your skin, or on your map.
 ## Special texture of about OtherSprite_Path
 about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. also can look as [OtherSprite_ExPath].
 ##
-#### Players death particle
+#### Some particles when players dies
   * Required reskin path: "...Gameplay/[OtherSprite_Path]/death_particle.png"
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
 ##
-#### Particles of players get flyFeather
+#### Some particles when players get flyFeather
   * Required reskin path: "...Gameplay/[OtherSprite_Path]/particles/feather.png"
   * Vanilla texture from: ".../Gameplay/particles/feather.png"
 ##
