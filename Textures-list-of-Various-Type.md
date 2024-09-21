@@ -24,6 +24,7 @@ Them can be used on your skin, or on your map.
     * _Note: ".../hair[number].png" must exist before do that._
 > 
 * **Various entities's outline     ―――     "...Gameplay/[their sprites directory]/outline.png"**
+>
 * **Various entities's death particle     ―――     "...Gameplay/[its sprites directory]/death_particle.png"**
   * Vanilla texture from: ".../Gameplay/characters/player/hair00.png"
     * `Theoretically this should work for any entity if them has death effect. if not so please feedback it.`
