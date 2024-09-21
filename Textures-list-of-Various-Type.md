@@ -83,15 +83,14 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 The following should be rename as [CharacterID] in the main config, 
 if you want not to reskin someone else of CelesteNet:
 
-* **vanilla**
+* ――― **vanilla**
   * player     ―――   # Maddy
   * player_no_backpack     ―――   # Maddy
   * player_badeline     ―――   # Baddy
   * player_playback
-* [**JungleHelper**](https://gamebanana.com/mods/292711)
-  * junglehelper_madeline_lantern     ―――   # Maddy
-  * junglehelper_badeline_lantern     ―――   # Baddy
-<br>![ml](https://github.com/user-attachments/assets/3d3dbc12-f993-45cc-86f4-0bb798e44065) ![bl](https://github.com/user-attachments/assets/ab3d5d30-b2a4-4222-b57d-6cee5e706575)
+* ――― [**JungleHelper**](https://gamebanana.com/mods/292711)
+  * `junglehelper_madeline_lantern` `junglehelper_badeline_lantern`
+    <br> ![ml](https://github.com/user-attachments/assets/3d3dbc12-f993-45cc-86f4-0bb798e44065) ![bl](https://github.com/user-attachments/assets/ab3d5d30-b2a4-4222-b57d-6cee5e706575)
 
 ---
 ### Extended player animations
