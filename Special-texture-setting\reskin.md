@@ -1,10 +1,9 @@
 [Back to parent page](https://github.com/AAA1459/SkinModHelper/wiki/Textures-list-of-Various-Type)
 
-Here will be included some textures setting allowed by SkinModHelper,
-Them can be used on your skin, or on your map.
-
 ---
 # _General part_
+Here will be included some textures setting allowed by SkinModHelper,
+Them can be used on your skin, or on your map.
 
 ##
 ### Target sprites's bangs
