@@ -68,8 +68,9 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * `XaphanHelper_ceilingIdle` ― `XaphanHelper_ceilingMove` ―――>> used when player grabing the ceiling.
   * XaphanHelper_slopeSlide ―――>> used when player slideing on slideable slope.
   * XaphanHelper_turnAround ―――>> unused for now
-* Kelper
-  * `kelper_reachDown` <sup>--------</sup> `kelper_reachUp` <sup>-----------</sup> `kelper_touch` <br>
+* [**Kelper**](https://gamebanana.com/mods/525058)
+  * Interactive animations when interact with its entity
+    * `kelper_reachDown` <sup>--------</sup> `kelper_reachUp` <sup>-----------</sup> `kelper_touch` <br>
 ![kelper_reachDown](https://github.com/user-attachments/assets/d1eec3a9-6313-4fdc-9bdd-2fbea7a6ae9c) ―― ![kelper_reachUp](https://github.com/user-attachments/assets/4f76f073-d5ae-4dae-bf72-220aa1b39115) ―― ![kelper_touch](https://github.com/user-attachments/assets/a068e25d-24c4-4022-858d-4ab94ae5c5b2)
 
 
