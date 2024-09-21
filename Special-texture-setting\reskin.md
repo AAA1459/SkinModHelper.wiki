@@ -1,6 +1,7 @@
 [Back to parent page](https://github.com/AAA1459/SkinModHelper/wiki/Textures-list-of-Various-Type)
 
 ---
+---
 # _General part_
 Here will be included some textures setting allowed by SkinModHelper,
 Them can be used on your skin, or on your map.
@@ -43,7 +44,6 @@ Them can be used on your skin, or on your map.
   * `If you need color, please directly filling into the your particles.`
   * No guarantee of compatibility with most helpers.
 
----
 ---
 ---
 # _OtherSprite_Path part_
