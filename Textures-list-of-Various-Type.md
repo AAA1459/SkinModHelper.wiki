@@ -21,7 +21,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * badeline_beam
   * badeline_beam_start
   * badeline_projectile
-  * `lookout` <sup>――――――――</sup> `payphone` <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d) ― ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
+  * `lookout` <sup>_____________________</sup> `payphone` <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d) ―― ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
   * CollabUtils2_sitBench <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
@@ -43,8 +43,9 @@ if you want not to reskin someone else of CelesteNet:
   * player_badeline     ―――   # Baddy
   * player_playback
 * [**JungleHelper**](https://gamebanana.com/mods/292711)
-  * `junglehelper_madeline_lantern` `junglehelper_badeline_lantern`
-    <br> ![ml](https://github.com/user-attachments/assets/3d3dbc12-f993-45cc-86f4-0bb798e44065) ―――― ![bl](https://github.com/user-attachments/assets/fb3b3b6d-057b-49ea-bbd8-d5a03a7ad059)
+  * `junglehelper_madeline_lantern` <sup>____</sup> `junglehelper_badeline_lantern`
+    <br> ![ml](https://github.com/user-attachments/assets/656ab7be-4041-42fd-906e-eb6d9c98ae46) ――――――― ![bl](https://github.com/user-attachments/assets/fb3b3b6d-057b-49ea-bbd8-d5a03a7ad059)
+
 
 ---
 ### Extended player animations
