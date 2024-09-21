@@ -27,8 +27,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
   * `HonlyHelper_CatPetterh` <br> ![petter](https://github.com/user-attachments/assets/7ec29efa-cc4a-47ac-a3ca-02d9f16c81ce)
 * [**WorldMapHelper**](https://gamebanana.com/mods/333375)
-  * WorldMapHelper_player     ―――   # Maddy
-  * WorldMapHelper_badeline     ―――   # Baddy
+  * `WorldMapHelper_player` <sup>-------</sup> `WorldMapHelper_badeline` <br> ![wmm](https://github.com/user-attachments/assets/8d5ad210-4681-4e13-a7f7-390659582022) ———— ![wmb](https://github.com/user-attachments/assets/db2779c5-29f8-438b-a3db-3f1c1089fecf)
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
   * XaphanHelper_player_spinJump     ―――   # Maddy
 
