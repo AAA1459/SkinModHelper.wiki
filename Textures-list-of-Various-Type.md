@@ -95,7 +95,7 @@ if you want not to reskin someone else of CelesteNet:
 ---
 ### Extended player animations
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
-* [**SkinModHelper**](https://gamebanana.com/mods/166543)
+* [**SkinModHelper**](https://gamebanana.com/mods/473796)
   * swimSide     ―――     used swimming sideways
   * swimDash     ―――     used when player doing an dash in water.
   * dashCrouch     ―――     used when player doing an CrouchDash or DemoDash.
@@ -116,14 +116,14 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 
 ---
 Introduce other somethings by the way... somethings that not only works to players.
-* deathExAnim     ―――   # [**SkinModHelper**](https://gamebanana.com/mods/166543)
+* deathExAnim     ―――   # [**SkinModHelper**](https://gamebanana.com/mods/473796)
   * used when entity generating death particles. this will delay it until this anim finish.
     * if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
 
 ---
 ## _Refill Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
-* [**SkinModHelper**](https://gamebanana.com/mods/166543)
+* [**SkinModHelper**](https://gamebanana.com/mods/473796)
   * refill
   * refillTwo
 * [**ExtendedVariantMode**](https://gamebanana.com/mods/53650)
