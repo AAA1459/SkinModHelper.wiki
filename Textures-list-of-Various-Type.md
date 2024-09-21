@@ -24,9 +24,9 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * lookout <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d)
   * payphone <br> ![payphone](https://github.com/user-attachments/assets/d9c405a6-dbf4-4009-9fa6-dba370755f3e)
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
-  * CollabUtils2_sitBench <br> ![sitBench](https://github.com/user-attachments/assets/2408effd-6831-4a0b-969d-dadbe8e0ca92)
+  * CollabUtils2_sitBench <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
-  * HonlyHelper_CatPetterh <br> ![petter](https://github.com/user-attachments/assets/eb74ccb2-eb05-40b0-b968-00297249d31e)
+  * HonlyHelper_CatPetterh <br> ![petter](https://github.com/user-attachments/assets/8bd482de-5ef6-46be-aef7-0651d8d7967c)
 * [**WorldMapHelper**](https://gamebanana.com/mods/333375)
   * WorldMapHelper_player     ―――   # Maddy
   * WorldMapHelper_badeline     ―――   # Baddy
@@ -45,7 +45,7 @@ if you want not to reskin someone else of CelesteNet:
   * player_playback
 * [**JungleHelper**](https://gamebanana.com/mods/292711)
   * `junglehelper_madeline_lantern` `junglehelper_badeline_lantern`
-    <br> ![ml](https://github.com/user-attachments/assets/3d3dbc12-f993-45cc-86f4-0bb798e44065) ―――― ![bl](https://github.com/user-attachments/assets/ab3d5d30-b2a4-4222-b57d-6cee5e706575)
+    <br> ![ml](https://github.com/user-attachments/assets/3d3dbc12-f993-45cc-86f4-0bb798e44065) ―――― ![bl](https://github.com/user-attachments/assets/fb3b3b6d-057b-49ea-bbd8-d5a03a7ad059)
 
 ---
 ### Extended player animations
@@ -63,6 +63,7 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
     * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
 * [**CommunalHelper**](https://gamebanana.com/mods/53697)
   * anim_player_elytra_fly ―――>> used when player deploy its elytra in some maps.
+<br> ![fly](https://github.com/user-attachments/assets/714f1d19-9b45-45a6-ba6d-2e6aac8ba0e7)
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
   * `XaphanHelper_ceilingIdle` ― `XaphanHelper_ceilingMove` ―――>> used when player grabing the ceiling.
   * XaphanHelper_slopeSlide ―――>> used when player slideing on slideable slope.
