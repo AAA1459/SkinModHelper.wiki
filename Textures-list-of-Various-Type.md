@@ -70,12 +70,12 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * payphone     ―――   # Maddy
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
   * CollabUtils2_sitBench     ―――   # Maddy
-* **HonlyHelper**
+* [**HonlyHelper**](https://gamebanana.com/mods/53699)
   * HonlyHelper_CatPetter     ―――   # Maddy
-* **WorldMapHelper**
+* [**WorldMapHelper**](https://gamebanana.com/mods/333375)
   * WorldMapHelper_player     ―――   # Maddy
   * WorldMapHelper_badeline     ―――   # Baddy
-* **XaphanHelper**
+* [**XaphanHelper**](https://gamebanana.com/mods/53729)
   * XaphanHelper_player_spinJump     ―――   # Maddy
 
 ---
@@ -88,14 +88,14 @@ if you want not to reskin someone else of CelesteNet:
   * player_no_backpack     ―――   # Maddy
   * player_badeline     ―――   # Baddy
   * player_playback
-* **JungleHelper**
+* [**JungleHelper**](https://gamebanana.com/mods/292711)
   * junglehelper_madeline_lantern     ―――   # Maddy
   * junglehelper_badeline_lantern     ―――   # Baddy
 
 ---
 ### Extended player animations
 Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
-* **SkinModHelper**
+* [**SkinModHelper**](https://gamebanana.com/mods/166543)
   * swimSide     ―――     used swimming sideways
   * swimDash     ―――     used when player doing an dash in water.
   * dashCrouch     ―――     used when player doing an CrouchDash or DemoDash.
@@ -106,26 +106,27 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
   * jumpCrazy     ―――     used when player did an super/hyper/wallbounce, But only last until falls.
   * [key]_carry     ―――     
     * extended to when player carrying something, if you are theo smuggle enthusiast. (Not 100% stable)
-* **CommunalHelper**
+* [**CommunalHelper**](https://gamebanana.com/mods/53697)
   * anim_player_elytra_fly     ―――     used when player deploy its elytra in some maps.
-* **XaphanHelper**
+* [**XaphanHelper**](https://gamebanana.com/mods/53729)
   * XaphanHelper_ceilingIdle     ―――     used when player grabing the ceiling.
+  * XaphanHelper_ceilingMove     ―――     same above
   * XaphanHelper_slopeSlide     ―――     used when player slideing on slideable slope.
-  * `XaphanHelper's more related content could be found in its Sprites.xml, so won't dwell on it here.`
+  * XaphanHelper_turnAround     ―――     unused for now
 
 ---
 Introduce other somethings by the way... somethings that not only works to players.
-* deathExAnim     ―――   # **SkinModHelper**
+* deathExAnim     ―――   # [**SkinModHelper**](https://gamebanana.com/mods/166543)
   * used when entity generating death particles. this will delay it until this anim finish.
     * if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
 
 ---
 ## _Refill Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
-* **SkinModHelper**
+* [**SkinModHelper**](https://gamebanana.com/mods/166543)
   * refill
   * refillTwo
-* **ExtendedVariantMode**
+* [**ExtendedVariantMode**](https://gamebanana.com/mods/53650)
   * ExtendedVariantMode_JumpRefill_Blue
   * ExtendedVariantMode_JumpRefill_Green
 
