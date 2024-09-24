@@ -64,15 +64,15 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
 ##
 ###  Mountain climber mark 
   * Required reskin path: ".../Mountain/[OtherSprite_Path]/marker/[etc]"
+    * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
+      * `223x284 come from Vanilla texture after cropping redundant borders`
   * Vanilla texture from: ".../Mountain/marker/[etc]"
-  * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
-    * `223x284 come from Vanilla texture after cropping redundant borders`
 ##
 ###  The loading icon of game startup 
   * Required reskin path: ".../Overworld/[OtherSprite_Path]/loading/[etc]"
-  * Vanilla texture from: ".../Overworld/loading/[etc]"
   * _Note: its skins works is randomly, doesn't matter with your currently enabled skin._
     * _Also please do not add the same image to two different paths or more for this, it messes with randomness._
+  * Vanilla texture from: ".../Overworld/loading/[etc]"
 ---
 
 [Back to parent page](https://github.com/AAA1459/SkinModHelper/wiki/Textures-list-of-Various-Type)
