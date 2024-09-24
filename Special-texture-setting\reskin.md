@@ -64,9 +64,10 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
 ##
 ###  Mountain climber mark 
   * Required reskin path: ".../Mountain/[OtherSprite_Path]/marker/[etc]"
-    * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in game._
+    * _Note: the reskin texture size should be 223x284, for make it look as big as vanilla in-game._
       * `223x284 come from Vanilla texture after cropping redundant borders`
   * Vanilla texture from: ".../Mountain/marker/[etc]"
+    * Although in the Graphics Dump its size are 300x300, but it will be much smaller in-game than vanilla.
 ##
 ###  The loading icon of game startup 
   * Required reskin path: ".../Overworld/[OtherSprite_Path]/loading/[etc]"
