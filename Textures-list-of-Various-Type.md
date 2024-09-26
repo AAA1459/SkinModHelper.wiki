@@ -60,7 +60,6 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
   * `wallBounce` ―――>> used when player did an wallbounce.
   * `jumpCrazy` ―――>> used when player did an super/hyper/wallbounce, But only last until falls.
   * `[key]_carry` ―――>> extended to when player carrying something, <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; if you are theo smuggle enthusiast. (Not 100% stable)
-  * the above animations does not exist by default, you can use your imagination to add them to your skin
 * [**CommunalHelper**](https://gamebanana.com/mods/53697)
   * `anim_player_elytra_fly` ―――>> used when player deploy its elytra in some maps.
 <br> ![fly](https://github.com/user-attachments/assets/714f1d19-9b45-45a6-ba6d-2e6aac8ba0e7)
