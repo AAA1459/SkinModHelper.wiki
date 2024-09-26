@@ -15,12 +15,12 @@ Here are some textures records, collected from some helpers or vanilla. (21/9/20
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
 * **vanilla**
-  * badeline     ―――   # Baddy
-  * badelineBoost
-  * badeline_Boss     ―――   # Baddy
-  * badeline_beam
-  * badeline_beam_start
-  * badeline_projectile
+  * `badeline`     ―――   # Baddy
+  * `badelineBoost`
+  * `badeline_Boss`     ―――   # Baddy
+  * `badeline_beam`
+  * `badeline_beam_start`
+  * `badeline_projectile`
   * `lookout` <sup>----------------------</sup> `payphone` <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d) ―― ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
   * `CollabUtils2_sitBench` <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
@@ -37,10 +37,10 @@ The following should be rename as [CharacterID] in the main config,
 if you want not to reskin someone else of CelesteNet:
 
 * **vanilla**
-  * player     ―――   # Maddy
-  * player_no_backpack     ―――   # Maddy
-  * player_badeline     ―――   # Baddy
-  * player_playback
+  * `player`     ―――   # Maddy
+  * `player_no_backpack`     ―――   # Maddy
+  * `player_badeline`     ―――   # Baddy
+  * `player_playback`
 * [**JungleHelper**](https://gamebanana.com/mods/292711)
   * `junglehelper_madeline_lantern` <sup>----</sup> `junglehelper_badeline_lantern`
     <br> ![ml](https://github.com/user-attachments/assets/656ab7be-4041-42fd-906e-eb6d9c98ae46) ――――――― ![bl](https://github.com/user-attachments/assets/fb3b3b6d-057b-49ea-bbd8-d5a03a7ad059)
@@ -48,17 +48,19 @@ if you want not to reskin someone else of CelesteNet:
 
 ---
 ### Extended player animations
-Here we will introduce some extended animations keys of based on vanilla, You can add those animations to `<player>` IDs.
+Here we will introduce some extended animations keys of based on vanilla, you can add those animations to `<player>` ID.
+<br> And some of them not contain a snapshot and original sprites, but you can use your imagination to add them.
 * [**SkinModHelper**](https://gamebanana.com/mods/473796)
-  * swimSide ―――>> used swimming sideways
-  * swimDash ―――>> used when player doing an dash in water.
-  * dashCrouch ―――>> used when player doing an CrouchDash or DemoDash.
-  * swimDashCrouch ―――>> You know.
-  * jumpHyper ―――>> used when player did an Hyper/wavedash.
-  * jumpSuper  ―――>> used when player did an Super.
-  * wallBounce ―――>> used when player did an wallbounce.
-  * jumpCrazy ―――>> used when player did an super/hyper/wallbounce, But only last until falls.
-  * [key]_carry ―――>> extended to when player carrying something, <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; if you are theo smuggle enthusiast. (Not 100% stable)
+  * `swimSide` ―――>> used swimming sideways
+  * `swimDash` ―――>> used when player doing an dash in water.
+  * `dashCrouch` ―――>> used when player doing an CrouchDash or DemoDash.
+  * `swimDashCrouch` ―――>> You know.
+  * `jumpHyper` ―――>> used when player did an Hyper/wavedash.
+  * `jumpSuper`  ―――>> used when player did an Super.
+  * `wallBounce` ―――>> used when player did an wallbounce.
+  * `jumpCrazy` ―――>> used when player did an super/hyper/wallbounce, But only last until falls.
+  * `[key]_carry` ―――>> extended to when player carrying something, <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; if you are theo smuggle enthusiast. (Not 100% stable)
+  * the above animations does not exist by default, you can use your imagination to add them to your skin
 * [**CommunalHelper**](https://gamebanana.com/mods/53697)
   * `anim_player_elytra_fly` ―――>> used when player deploy its elytra in some maps.
 <br> ![fly](https://github.com/user-attachments/assets/714f1d19-9b45-45a6-ba6d-2e6aac8ba0e7)
@@ -79,45 +81,45 @@ Here we will introduce some extended animations keys of based on vanilla, You ca
 ---
 Introduce other somethings by the way... somethings that not only works to players.
 * deathExAnim     ―――   # [**SkinModHelper**](https://gamebanana.com/mods/473796)
-  * used when entity generating death particles. this will delay it until this anim finish.
+  * can used when entity generating death particles. this will delay it until this anim finish.
     * if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
 
 ---
 ## _Refill Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in the map or skin's xml
 * [**SkinModHelper**](https://gamebanana.com/mods/473796)
-  * refill
-  * refillTwo
+  * `refill`
+  * `refillTwo`
 * [**ExtendedVariantMode**](https://gamebanana.com/mods/53650)
-  * ExtendedVariantMode_JumpRefill_Blue
-  * ExtendedVariantMode_JumpRefill_Green
+  * `ExtendedVariantMode_JumpRefill_Blue`
+  * `ExtendedVariantMode_JumpRefill_Green`
 
 ---
 ## _Strawberry Related_
 You can find those IDs in the corresponding helper's Sprites.xml, then to reskin them in skin's xml
 
-* CollabUtils2_speedBerry     ―――   # **CollabUtils2**
-* CollabUtils2_speedBerryExplosion     ―――   # **CollabUtils2**
-* CollabUtils2_perfectAnimation     ―――   # **CollabUtils2**
-* CollabUtils2_rainbowBerry     ―――   # **CollabUtils2**
-* CollabUtils2_ghostRainbowBerry     ―――   # **CollabUtils2**, Ghost
-* CollabUtils2_holoRainbowBerry     ―――   # **CollabUtils2**
-* CollabUtils2_desaturatedHoloRainbowBerry     ―――   # **CollabUtils2**
-* CollabUtils2_silverBerry     ―――   # **CollabUtils2**
-* CollabUtils2_ghostSilverBerry     ―――   # **CollabUtils2**, Ghost
-* goldberry     ―――   # **vanilla**
-* ghostberry     ―――   # **vanilla**, Ghost
-* goldghostberry     ―――   # **vanilla**, Ghost
-* ghostberrySeed     ―――   # **vanilla**, Ghost, Seed
-* goldberrySeed     ―――   # **vanilla** (Unused), Seed
-* goldberryFriend     ―――   # **PetStrawberry**
-* ghostberryFriend     ―――   # **PetStrawberry**
-* moonberry     ―――   # **vanilla**
-* moonghostberry     ―――   # **vanilla**, Ghost
-* moonberryFriend     ―――   # **PetStrawberry**
-* strawberry     ―――   # **vanilla** 
-* strawberrySeed     ―――   # **vanilla**, Seed
-* strawberryFriend     ―――   # **PetStrawberry**
+* `CollabUtils2_speedBerry`     ―――   # **CollabUtils2**
+* `CollabUtils2_speedBerryExplosion`     ―――   # **CollabUtils2**
+* `CollabUtils2_perfectAnimation`     ―――   # **CollabUtils2**
+* `CollabUtils2_rainbowBerry`     ―――   # **CollabUtils2**
+* `CollabUtils2_ghostRainbowBerry`     ―――   # **CollabUtils2**, Ghost
+* `CollabUtils2_holoRainbowBerry`     ―――   # **CollabUtils2**
+* `CollabUtils2_desaturatedHoloRainbowBerry`     ―――   # **CollabUtils2**
+* `CollabUtils2_silverBerry`     ―――   # **CollabUtils2**
+* `CollabUtils2_ghostSilverBerry`     ―――   # **CollabUtils2**, Ghost
+* `goldberry`     ―――   # **vanilla**
+* `ghostberry`     ―――   # **vanilla**, Ghost
+* `goldghostberry`     ―――   # **vanilla**, Ghost
+* `ghostberrySeed`     ―――   # **vanilla**, Ghost, Seed
+* `goldberrySeed`     ―――   # **vanilla** (Unused), Seed
+* `goldberryFriend`     ―――   # **PetStrawberry**
+* `ghostberryFriend`     ―――   # **PetStrawberry**
+* `moonberry`     ―――   # **vanilla**
+* `moonghostberry`     ―――   # **vanilla**, Ghost
+* `moonberryFriend`     ―――   # **PetStrawberry**
+* `strawberry`     ―――   # **vanilla** 
+* `strawberrySeed`     ―――   # **vanilla**, Seed
+* `strawberryFriend`     ―――   # **PetStrawberry**
 
 ---
 ## _Setting textures offset_
