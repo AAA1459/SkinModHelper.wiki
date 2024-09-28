@@ -1,5 +1,5 @@
 ## Intro
-Here are some textures records, collected from some helpers or vanilla. (26/9/2024)
+Here are some textures records, collected from some helpers or vanilla. (28/9/2024)
 
 * [[jump to banana page]](https://gamebanana.com/mods/473796)
 * [[jump to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
@@ -21,13 +21,17 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
   * `badeline_beam`
   * `badeline_beam_start`
   * `badeline_projectile`
-  * `lookout` <sup>----------------------</sup> `payphone` <br> ![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d) ―― ![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
+  * `lookout` &emsp; &emsp; &emsp;&emsp; `payphone` <br> 
+![lookout](https://github.com/user-attachments/assets/67b34c95-84ef-4440-9598-279cb7d66f5d)&nbsp;
+![payphone](https://github.com/user-attachments/assets/60434e0d-783c-4b61-8314-2baad1dc4b2c)
 * [**CollabUtils2**](https://gamebanana.com/mods/53704)
   * `CollabUtils2_sitBench` <br> ![sitBench](https://github.com/user-attachments/assets/26804033-08a9-403e-a67c-9030b66b7691)
 * [**HonlyHelper**](https://gamebanana.com/mods/53699)
   * `HonlyHelper_CatPetterh` <br> ![petter](https://github.com/user-attachments/assets/7ec29efa-cc4a-47ac-a3ca-02d9f16c81ce)
 * [**WorldMapHelper**](https://gamebanana.com/mods/333375)
-  * `WorldMapHelper_player` <sup>-------</sup> `WorldMapHelper_badeline` <br> ![wmm](https://github.com/user-attachments/assets/8d5ad210-4681-4e13-a7f7-390659582022) ———— ![wmb](https://github.com/user-attachments/assets/db2779c5-29f8-438b-a3db-3f1c1089fecf)
+  * `WorldMapHelper_player` `WorldMapHelper_badeline` <br> 
+![wmm](https://github.com/user-attachments/assets/8d5ad210-4681-4e13-a7f7-390659582022)&emsp;&emsp;
+![wmb](https://github.com/user-attachments/assets/db2779c5-29f8-438b-a3db-3f1c1089fecf)
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
   * XaphanHelper_player_spinJump     ―――   # Maddy
 
@@ -42,8 +46,9 @@ if you want not to reskin someone else of CelesteNet:
   * `player_badeline`     ―――   # Baddy
   * `player_playback`
 * [**JungleHelper**](https://gamebanana.com/mods/292711)
-  * `junglehelper_madeline_lantern` <sup>----</sup> `junglehelper_badeline_lantern`
-    <br> ![ml](https://github.com/user-attachments/assets/656ab7be-4041-42fd-906e-eb6d9c98ae46) ――――――― ![bl](https://github.com/user-attachments/assets/fb3b3b6d-057b-49ea-bbd8-d5a03a7ad059)
+  * `junglehelper_madeline_lantern` `junglehelper_badeline_lantern` <br> 
+![ml](https://github.com/user-attachments/assets/656ab7be-4041-42fd-906e-eb6d9c98ae46) &emsp; &emsp; &emsp;&emsp;&emsp;
+![bl](https://github.com/user-attachments/assets/fb3b3b6d-057b-49ea-bbd8-d5a03a7ad059)
 
 
 ---
@@ -70,14 +75,18 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
 <br> ![slopeSlide](https://github.com/user-attachments/assets/12ce5bd8-0687-430a-945d-6edc3a84f187)
   * XaphanHelper_turnAround ―――>> unused for now
 * [**Kelper**](https://gamebanana.com/mods/525058)
-  * Interactive animations when interact with its entity
-    * `kelper_reachDown` <sup>--------</sup> `kelper_reachUp` <sup>-----------</sup> `kelper_touch`
-<br> ![kelper_reachDown](https://github.com/user-attachments/assets/d1eec3a9-6313-4fdc-9bdd-2fbea7a6ae9c) ―― ![kelper_reachUp](https://github.com/user-attachments/assets/4f76f073-d5ae-4dae-bf72-220aa1b39115) ―― ![kelper_touch](https://github.com/user-attachments/assets/a068e25d-24c4-4022-858d-4ab94ae5c5b2)
-
-
-
+  * `kelper_reachDown`&nbsp;&nbsp; `kelper_reachUp` &emsp;&nbsp; `kelper_touch` ―――>> Interactive animations when interact with its entity <br> 
+![kelper_reachDown](https://github.com/user-attachments/assets/d1eec3a9-6313-4fdc-9bdd-2fbea7a6ae9c)&nbsp;
+![kelper_reachUp](https://github.com/user-attachments/assets/4f76f073-d5ae-4dae-bf72-220aa1b39115)&nbsp;
+![kelper_touch](https://github.com/user-attachments/assets/a068e25d-24c4-4022-858d-4ab94ae5c5b2)
+  * `kelper_nailDown` &nbsp; &nbsp; `kelper_nailSide` &nbsp; &nbsp; `kelper_nailUp` &emsp; &nbsp; `kelper_nailDown_ground`<br>
+![nailDown](https://github.com/user-attachments/assets/7ec6efae-bc19-41f9-a402-97ea7aeef23a)&nbsp;
+![nailSide](https://github.com/user-attachments/assets/c11fde3f-c936-4926-abfc-e263e2bc7492)&nbsp;
+![nailUp](https://github.com/user-attachments/assets/35c1a7e2-5a99-4f42-8524-23a9da9e98e8)&nbsp;
+![nailDownG](https://github.com/user-attachments/assets/8520329b-456d-41b3-8787-62ffe9afcf8f)
 
 ---
+
 Introduce other somethings by the way... somethings that not only works to players.
 * deathExAnim     ―――   # [**SkinModHelper**](https://gamebanana.com/mods/473796)
   * can used when entity generating death particles. this will delay it until this anim finish.
