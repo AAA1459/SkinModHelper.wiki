@@ -1,5 +1,5 @@
 ## Intro
-Here are some textures records, collected from some helpers or vanilla. (28/9/2024)
+Here are some textures records, collected from some helpers or vanilla. (29/9/2024)
 
 * [[jump to banana page]](https://gamebanana.com/mods/473796)
 * [[jump to guide]](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md#more-miscellaneous)
@@ -33,7 +33,7 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 ![wmm](https://github.com/user-attachments/assets/8d5ad210-4681-4e13-a7f7-390659582022)&emsp;&emsp;
 ![wmb](https://github.com/user-attachments/assets/db2779c5-29f8-438b-a3db-3f1c1089fecf)
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
-  * XaphanHelper_player_spinJump     ―――   # Maddy
+  * `XaphanHelper_player_spinJump`     ―――   # Maddy
 
 ---
 ### `<player>` IDs
@@ -83,12 +83,13 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
 ![nailDown](https://github.com/user-attachments/assets/7ec6efae-bc19-41f9-a402-97ea7aeef23a)&nbsp;
 ![nailSide](https://github.com/user-attachments/assets/c11fde3f-c936-4926-abfc-e263e2bc7492)&nbsp;
 ![nailUp](https://github.com/user-attachments/assets/35c1a7e2-5a99-4f42-8524-23a9da9e98e8)&nbsp;
-![nailDownG](https://github.com/user-attachments/assets/8520329b-456d-41b3-8787-62ffe9afcf8f)
+![nailDownG](https://github.com/user-attachments/assets/8520329b-456d-41b3-8787-62ffe9afcf8f) 
+<br> `kelper_nailDiagonalUp` `kelper_nailDiagonalDown`
 
 ---
 
 Introduce other somethings by the way... somethings that not only works to players.
-* deathExAnim     ―――   # [**SkinModHelper**](https://gamebanana.com/mods/473796)
+* `deathExAnim`     ―――   # [**SkinModHelper**](https://gamebanana.com/mods/473796)
   * can used when entity generating death particles. this will delay it until this anim finish.
     * if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
 
