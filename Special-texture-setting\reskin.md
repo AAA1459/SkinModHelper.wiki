@@ -69,7 +69,7 @@ about [OtherSprite_Path], that refers to a field in SkinModHelperConfig.yaml. al
   * Vanilla texture from: ".../Mountain/marker/[etc]"
     * Although in the Graphics Dump its size are 300x300, <br> but it will be much smaller in-game if you holds the reskin one as 300x300.
 ##
-###  The loading icon of game startup 
+###  The loading icon for game startup 
   * Required reskin path: ".../Overworld/[OtherSprite_Path]/loading/[etc]"
   * Vanilla texture from: ".../Overworld/loading/[etc]"
   * _Note: its skins works is randomly, doesn't matter with your currently enabled skin._
