@@ -92,7 +92,7 @@ Introduce other somethings by the way... somethings that not only works to playe
 * `deathExAnim`     ―――   # [**SkinModHelper**](https://gamebanana.com/mods/473796)
   * can used when entity generating death particles. this will delay it until this anim finish.
     * if you want the another anim when entity facing left-side, so this `deathExAnim_Alt`.
-  * **Note: This animation's position will to be its size center when used is game**
+  * **Note: This animation's position will to be its size center when used in game**
 
 ---
 ## _Refill Related_
