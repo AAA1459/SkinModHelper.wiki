@@ -3,12 +3,7 @@ Documented some code, maybe
 Don't look here if you just want to make skins and not helpers.
 
 
-## PlayerAnimations
-When you want to add animations to your player, you may want to be aware of a few things relative to SMH+.
-
-For example, if you use other entities to play animations that include players and make the player invisible, them will not have color grading, silhouettes, hair, etc.
-
-XaphanHelper or CH or SMH+ have a way to fill the animations into the player itself and avoid above. here is just a minimal version of the key parts
+### Fill Animation For Player it self
 ```cs
 private static void on_PlayerSprite_CreateFramesMetadata(On.Celeste.PlayerSprite.orig_CreateFramesMetadata orig, string id) {
    orig(id);
@@ -21,5 +16,10 @@ private static void on_PlayerSprite_CreateFramesMetadata(On.Celeste.PlayerSprite
          existingPlayerAnim[animId] = fillAnim.Value;
    }
 }
+...
+// in elsewhere uses
+  player.Sprite.Play("[someAnim from yourAnimSet]");
 ```
-then when you want to use custom animation, just need `player.Sprite.Play("[someAnim from yourAnimSet]");`:
+This will gain color grading, silhouettes, hair, etc. support compared to use other entities to play animations that include players and make the player invisible
+
+And almost a minimalist version of XaphanHelper or CH or SMH+ related parts
