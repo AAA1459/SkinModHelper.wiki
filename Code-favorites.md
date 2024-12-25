@@ -1,5 +1,8 @@
 Documented some code, maybe
 
+Don't look here if you just want to make skins and not helpers.
+
+
 ## PlayerAnimations
 When you want to add animations to your player, you may want to be aware of a few things relative to SMH+.
 
