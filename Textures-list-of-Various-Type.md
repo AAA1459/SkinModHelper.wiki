@@ -90,6 +90,8 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
 <br>![aqua_hookidle](https://github.com/user-attachments/assets/c3c15beb-7019-4fbd-870b-6a6011367a5d)
   * `aqua_iceslide` `aqua_icestumble` <br>&emsp;―――>> when sliding on the aqua iceblock. the latter's sprite almost same as vanilla `runStumble`
 <br>![aqua_iceslide](https://github.com/user-attachments/assets/4463cc84-5f1c-4f9b-b8f8-7c9ec7c5a662)
+  * `aqua_electricshock` ―――>> when player with metal hook touch the lightning (R.I.P.)
+<br>![aqua_electricshock](https://github.com/user-attachments/assets/9b861961-c141-4297-a1ee-f221f6d9f29d)
 
 
 
