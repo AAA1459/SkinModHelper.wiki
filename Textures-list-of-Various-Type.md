@@ -87,10 +87,10 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
 <br> `kelper_nailDiagonalUp` `kelper_nailDiagonalDown`
 * [**AQUA**](https://gamebanana.com/mods/563848)
   * `aqua_hookidle` `aqua_hookdown` `aqua_hookup` `aqua_hookflip`<br>![aqua_hookidle](https://github.com/user-attachments/assets/5e3e04fd-acdf-4333-948d-6b3b15b3c27c)
-  * `aqua_iceslide` ―――>> when sliding on AQUA ice at high speed. <br> 
+  * `aqua_iceslide` ―――>> when sliding on the aqua iceblock at high speed. <br> 
 <br>![aqua_iceslide](https://github.com/user-attachments/assets/4463cc84-5f1c-4f9b-b8f8-7c9ec7c5a662)
-  * `aqua_icestumble` ―――>> when sliding on AQUA ice at low speed.
-    * actual animation refer to the vanilla runStumble.
+  * `aqua_icestumble` ―――>> when sliding the aqua iceblock at low speed.
+    * the actual animation refer to the vanilla `runStumble`.
 
 
 
