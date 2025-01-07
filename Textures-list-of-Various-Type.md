@@ -73,7 +73,10 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
 <br> ![XaphanHelper_ceilingMove](https://github.com/user-attachments/assets/f32cca24-a664-43c9-b3f1-10c4bdf1ea98)
   * `XaphanHelper_slopeSlide` ―――>> used when player slideing on slideable slope.
 <br> ![slopeSlide](https://github.com/user-attachments/assets/12ce5bd8-0687-430a-945d-6edc3a84f187)
-  * `XaphanHelper_turnAround` ―――>> unused for now
+  * `XaphanHelper_turnAround` `XaphanHelper_turnAround_reverse` `XaphanHelper_turnAround_end` 
+<br>&emsp;―――>> only used for [SoCM](https://gamebanana.com/mods/150769), first appeared in Area 3
+<br>![turnAround](https://github.com/user-attachments/assets/830161d3-4e7e-41e7-8acc-5d177f4eec50)
+
 * [**Kelper**](https://gamebanana.com/mods/525058)
   * `kelper_reachDown`&nbsp;&nbsp; `kelper_reachUp` &emsp;&nbsp; `kelper_touch` ―――>> Interactive animations when interact with its entity <br> 
 ![kelper_reachDown](https://github.com/user-attachments/assets/d1eec3a9-6313-4fdc-9bdd-2fbea7a6ae9c)&nbsp;
