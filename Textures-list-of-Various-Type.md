@@ -156,7 +156,7 @@ Width: [pixel Width of texture]     # maybe, game need get its center point
 Height: [pixel Height of texture]
 Premultiplied: [true/false]    # about this i don't know.
 ```
-3. Restart the game to make it work or reload.
+3. **Restart the game to make it work or reload.**
 
 _`This method does not come from SkinModHelper, just included as useful.`_
 
