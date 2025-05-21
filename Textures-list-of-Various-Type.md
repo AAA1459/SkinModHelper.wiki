@@ -67,7 +67,6 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
   * `[key]_Up`  `[key]_Down`  `[key]_Side`  `[key]_SideUp`  `[key]_SideDown` ―――>> Directional dash animations
     * <code>`[key]_Side`</code> takes precedence over <code>`[key]_SideUp`</code> <code>`[key]_SideDown`</code> if the latters do not exist.
     * <code>_the available keys: `dash` `dashCrouch` `swimDash` `swimDashCrouch` `dreamDashIn` `dreamDashOut`_</code>
-    * _**currently working only on dev**_
   * `[key]_carry` ―――>> extended to when player carrying something, <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &emsp; &emsp; if you are theo smuggle enthusiast. (Not 100% stable)
 * [**CommunalHelper**](https://gamebanana.com/mods/53697)
   * `anim_player_elytra_fly` ―――>> used when player deploy its elytra in some maps.
