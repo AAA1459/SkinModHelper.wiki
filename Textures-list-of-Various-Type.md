@@ -63,7 +63,7 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
   * `dashSlide` ―――>> used when started CrouchDash on ground. the animation canceling when turning backwards.
     * **Currently only available in the dev version**
   * `swimDashCrouch` ―――>> CrouchDash in water.
-  * `dashCrouch` ―――>> just CrouchDash.
+  * `dashCrouch` ―――>> CrouchDash.
   * `jumpHyper` ―――>> used when did a Hyper/wavedash.
   * `jumpSuper`  ―――>> used when did a Super.
   * `wallBounce` ―――>> used when did a WallBounce.
