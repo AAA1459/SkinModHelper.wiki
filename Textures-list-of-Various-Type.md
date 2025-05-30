@@ -58,10 +58,10 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
 * [**SkinModHelper**](https://gamebanana.com/mods/473796)
   * `swimSide` ―――>> used swimming sideways.
   * `swimDash` ―――>> used dashing in water.
+  * `dashGrounded` ―――>> used when landing from a down dash.
   * `dashSlide` ―――>> CrouchDash on ground. canceling when turning backwards.
   * `swimDashCrouch` ―――>> CrouchDash in water.
   * `dashCrouch` ―――>> just CrouchDash.
-  * `dashGrounded` ―――>> used when landing from a down dash.
   * `jumpHyper` ―――>> used when did a Hyper/wavedash.
   * `jumpSuper`  ―――>> used when did a Super.
   * `wallBounce` ―――>> used when did a WallBounce.
