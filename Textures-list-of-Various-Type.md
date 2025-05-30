@@ -56,14 +56,16 @@ if you want not to reskin someone else of CelesteNet:
 Here we will introduce some extended animations keys of based on vanilla, you can add those animations to `<player>` ID.
 <br> And some of them not contain a snapshot and original sprites, but you can use your imagination to add them.
 * [**SkinModHelper**](https://gamebanana.com/mods/473796)
-  * `swimSide` ―――>> used swimming sideways
-  * `swimDash` ―――>> used when player doing an dash in water.
-  * `dashCrouch` ―――>> used when player doing an CrouchDash or DemoDash.
-  * `swimDashCrouch` ―――>> You know.
-  * `jumpHyper` ―――>> used when player did an Hyper/wavedash.
-  * `jumpSuper`  ―――>> used when player did an Super.
-  * `wallBounce` ―――>> used when player did an wallbounce.
-  * `jumpCrazy` ―――>> used when player did an super/hyper/wallbounce, But only last until falls.
+  * `swimSide` ―――>> used swimming sideways.
+  * `swimDash` ―――>> used dashing in water.
+  * `dashSlide` ―――>> CrouchDash on ground.
+  * `swimDashCrouch` ―――>> CrouchDash in water.
+  * `dashCrouch` ―――>> just CrouchDash.
+  * `dashGrounded` ―――>> used when landing from a down dash.
+  * `jumpHyper` ―――>> used when did a Hyper/wavedash.
+  * `jumpSuper`  ―――>> used when did a Super.
+  * `wallBounce` ―――>> used when did a WallBounce.
+  * `jumpCrazy` ―――>> used when did an super/hyper/wallbounce, But only last until falls.
   * `[key]_Up`  `[key]_Down`  `[key]_Side`  `[key]_SideUp`  `[key]_SideDown` ―――>> Directional dash animations
     * <code>`[key]_Side`</code> takes precedence over <code>`[key]_SideUp`</code> <code>`[key]_SideDown`</code> if the latters do not exist.
     * <code>_the available keys: `dash` `dashCrouch` `swimDash` `swimDashCrouch` `dreamDashIn` `dreamDashOut`_</code>
