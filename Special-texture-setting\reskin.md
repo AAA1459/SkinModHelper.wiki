@@ -31,18 +31,6 @@ Them can be used on your skin, or on your map.
 ###  Badeline orb's stretch sprite
   * Required reskin path: ".../Gameplay/[its sprites directory]/stretch.png"
   * Vanilla texture from: ".../Gameplay/objects/badelineboost/stretch.png"
-##
-###  Booster class entities's residue foam particles
-  * Required reskin path: ".../Gameplay/[their sprites directory]/blob.png"
-    * `If you need color, please directly filling into the your particles.`
-  * Vanilla texture from: ".../Gameplay/particles/blob.png"
-  * No compatibility with most helpers.
-##
-###  Some particles when Clouds triggered 
-  * Required reskin path: ".../Gameplay/[their sprites directory]/clouds.png"
-    * `If you need color, please directly filling into the your particles.`
-  * Vanilla texture from: ".../Gameplay/particles/cloud.png"
-  * No guarantee of compatibility with most helpers.
 
 ---
 ---
