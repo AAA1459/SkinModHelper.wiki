@@ -59,9 +59,7 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
   * `swimSide` ―――>> used swimming sideways.
   * `swimDash` ―――>> used dashing in water.
   * `dashGrounded` ―――>> used when landing from a down dash.
-    * **Currently only available in the dev version**
   * `dashSlide` ―――>> used CrouchDash on ground. the animation canceling when turning backwards.
-    * **Currently only available in the dev version**
   * `swimDashCrouch` ―――>> CrouchDashing in water.
   * `dashCrouch` ―――>> CrouchDash.
   * `jumpHyper` ―――>> used when did a Hyper/wavedash.
