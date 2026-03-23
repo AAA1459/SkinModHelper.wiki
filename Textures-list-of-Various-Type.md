@@ -34,6 +34,10 @@ You can find those IDs in the corresponding helper's Sprites.xml, then to reskin
 ![wmb](https://github.com/user-attachments/assets/db2779c5-29f8-438b-a3db-3f1c1089fecf)
 * [**XaphanHelper**](https://gamebanana.com/mods/53729)
   * `XaphanHelper_player_spinJump`     ―――   # Maddy
+* [**MadelineCrystalHelper**](https://gamebanana.com/mods/553765)
+  * `MadelineCrystal.crystal`     ―――   # Maddy  <br><img width="136" height="136" alt="madeline_c" src="https://github.com/user-attachments/assets/d43a7c68-0713-4f89-88eb-c8b70c30b3ed" />
+
+
 
 ---
 ### `<player>` IDs
