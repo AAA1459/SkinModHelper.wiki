@@ -104,7 +104,10 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
   * `fliponice` ―――>> turning animation on iceblock, same as `flip`.
   * `aqua_electricshock` ―――>> touched the lightning with the metal hook (R.I.P.)
 <br>![aqua_electricshock](https://github.com/user-attachments/assets/9b861961-c141-4297-a1ee-f221f6d9f29d)
-  
+* [**Kosei Helper**](https://gamebanana.com/mods/556401)
+  * `ladder_climb` `ladder_cling` `ladder_climbBlue` `ladder_clinbBlue` `ladder_climbBlue` `ladder_clinbPink`<br>
+    <img width="136" height="136" alt="ladder" src="https://github.com/user-attachments/assets/071509aa-354a-4370-bd39-e9d31221ba70" />
+    
 
 
 ---
