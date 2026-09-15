@@ -9,8 +9,7 @@ if you mean the badeline npc.
 
 if you mean other you variants. 
 <br> just another config item to `skinmodhelperconfig.yaml`, with different `character_ID` and `OtherSprite_Path`.
-<br> that's all. the other you is essentially just a skin and doesn't require any additional stuff.
-
+<br> that's all. the other you is essentially a skin. silhouette is essentially a skin too just difference from it used as playback entity
 
 
 ***
