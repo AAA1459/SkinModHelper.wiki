@@ -107,8 +107,10 @@ Here we will introduce some extended animations keys of based on vanilla, you ca
 * [**Kosei Helper**](https://gamebanana.com/mods/556401)
   * `ladder_climb` `ladder_cling` `ladder_climbBlue` `ladder_clinbBlue` `ladder_climbBlue` `ladder_clinbPink`<br>
     <img width="136" height="136" alt="ladder" src="https://github.com/user-attachments/assets/071509aa-354a-4370-bd39-e9d31221ba70" />
-    
-
+  * `ladder_bg_climb` `ladder_bg_cling` `ladder_bg_climbBlue` `ladder_bg_clinbBlue` `ladder_bg_climbBlue` `ladder_bg_clinbPink`<br>
+    <img width="136" height="136" alt="ladderB" src="https://github.com/user-attachments/assets/1d73fc29-6231-41fa-b177-d94ba3f9b5f7" />
+  * `sleepy_zeroDashes` `sleepy_twoDashes` `sleepy_threeDashes` `sleepy_fourDashes` `sleepy_fiveDashes`
+    * same as `pretendDead` but different colors for baked hair.
 
 ---
 
